@@ -63,7 +63,29 @@ Mensen ontmoeten met zelfde muziek smaak zodat ze samen naar een concert kunnen 
 <hr>
 
 ## Concept Research
+Om een beter beeld te krijgen van hoe een matching app werkt ben ik verschillende dating apps gaan downloaden om te kijken hoe het proces van het aanmaken van een profiel verloopt. Want hoe leer je iemand beter kennen dan door een dating app :)
+
+_(Ik ga het niet hebben over alle stappen alleen de stappen die van toepassing zijn)_
+
+**Bumble**
+Tijdens het maken van je profiel wordt er gevraagd of je jouw nummer in kan vullen zodat je een verificatie code kan krijgen. Dit doen ze waarschijnlijk om te zorgen dat mensen niet met meerdere accounts gaan maken of bots zijn. Dit is ook handig voor mijn idee aangezien het de gebruiker wat meer zekerheid geeft over de personen op de app. Daarnaast wordt er gevraagd wanner je verjaardag is zodat ze weten hoe oud je bent. Hiermee geeft de gebruiker dus aan hoe oude die is en zo kan die ook later mensen zoeken op leeftijd. 
+
+Je gender is ook een goede hiermee weten mensen of je een man/vrouw of nonbinair bent. Ik kan me ook voorstellen dat je misschien alleen met het zelfde geslacht naar een concert wil gaan dus het zou fijn zijn als die optie er ook is.
+![Bumble](https://user-images.githubusercontent.com/118215949/233858916-f5d848e9-b9b4-46ea-9871-e8c283942377.jpg)
+
+Verder kan je hier dus meerdere foto's uploaden voor je profiel. Dit laat zien wie jij bent en hiermee krijgen de andere gebruikers een beeld van wie jij bent. Je gemaakte profiel is ook altijd aanpasbaar. Hier kan je nog informatie invullen over je interesses en iets over jezelf. Ze hebben bij Bumble dus een optie om interesses toe te voegen. Dit is een manier hoe ik de bands/artiesten kan verwerken in mijn onderdeel.
+![Bumble 2](https://user-images.githubusercontent.com/118215949/233858920-098c4783-810b-44b8-8c05-bea70260320e.jpg)
+
+**Hinge**
 abc
+
+
+**Amino**
+Amino is niet een dating app maar meer een community app voor mensen met de zelfde interesses die met elkaar kunnen praten.
+Vroeger had ik hier ooit een account op en dacht dat dit ook wel een mooi voorbeeld kan zijn.
+
+**Discord server**
+abs
 
 <hr>
 
