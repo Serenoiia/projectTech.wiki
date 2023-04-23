@@ -25,9 +25,23 @@ Voor mensen die graag met hun hond lopen en andere baasjes en honden willen lere
 <hr>
 
 ## Job stories
-
-* De gebruiker wil graag kunnen filteren, zodat hun makkelijker mensen kunnen vinden met dezelfde interesses.
-* De gebruiker wil een profiel kunnen aan maken, zodat mensen kunnen zien wie de gebruiker is en wat hun leuk vinden.
-* De gebruiker wil kunnen zoeken, zodat hun makkelijker kunnen vinden waar ze opzoek naar zijn.
+Gekozen concept: Concert buddies
+* De gebruiker wil graag kunnen filteren, zodat hun makkelijker mensen kunnen vinden met dezelfde muziek smaak.
+* De gebruiker wil een profiel kunnen aan maken, zodat mensen kunnen zien wie de gebruiker is waar hun fan van zijn.
+* De gebruiker wil kunnen zoeken, zodat hun makkelijker mensen kunnen vinden die luisteren naar dezelfde bands/artiesten.
 * De gebruiker wil kunnen inloggen, Zodat hun een profiel kunnen maken/hebben.
-* De gebruiker wil zijn profiel kunnen aanpassen, zodat het up to date blijft
+* De gebruiker wil zijn profiel kunnen aanpassen, zodat het up to date blijft.
+
+<hr>
+
+## Requirement list
+
+Ik ga verder met het profiel aanmaken onderdeel.
+Hier vult de gebruiker algemene informatie in over zichzelf.
+Zoals naar welke artiesten ze luisteren en informatie over hunzelf.
+* Naam in kunnen vullen
+* Email / nummer invullen
+* Leeftijd invullen
+* Artiesten/bands kiezen waar je naar luistert.
+* Een foto kunnen uploaden
+* About me schrijven
