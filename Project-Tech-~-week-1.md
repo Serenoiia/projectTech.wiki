@@ -82,10 +82,12 @@ Als 2e en laatste dating app heb ik Hinge gedownload. Hier was ik meer opzoek na
 
 **Amino**<br>
 Amino is niet een dating app maar meer een community app voor mensen met de zelfde interesses die met elkaar kunnen praten.
-Vroeger had ik hier ooit een account op en dacht dat dit ook wel een mooi voorbeeld kan zijn.
+Vroeger had ik hier ooit een account op en dacht dat dit ook wel een mooi voorbeeld kan zijn. Na het jaren niet meer gebruikt te hebben zie ik wel dat het enorm is veranderd (op een slechte manier). Overal staan advertenties en het is super onoverzichtelijk en onaantrekkelijk geworden. Maar goed het leuke aan dit profiel is dat je hier van alles kan aanpassen. Je profiel foto, achtergrond foto's, profiel kleur, bio, posts en status balkje. Daarnaast kunnen andere gebruiker ook op je profiel (wall) berichten plaatsen.
+![Amino](https://user-images.githubusercontent.com/118215949/233859959-41827a96-43be-471d-a1c1-014d62259359.jpg)
 
 **Discord server**<br>
-abs
+Als laatste ben ik nog gaan kijken naar een discord server van de band Palaye Royale. Deze discord server is dit jaar zelf door hun opgericht voor hun Fan base. Hier kunnen hun fans met elkaar praten over van alles en nog wat. Vroeger hadden ze kanalen per land maar ze zijn overgegaan om alles per festival & headliners te doen. Hier kan de fan base met elkaar praten en elkaar ontmoeten. Ik zag ook toen ze in Februari een concert hadden in Amsterdam dat er ook gevraagd werd of mensen samen naar het concert wouden gaan of elkaar wouden ontmoeten.
+![Discord](https://user-images.githubusercontent.com/118215949/233860090-f2726c8b-7d6c-4c80-80d6-cf144e9bd6ed.jpg)
 
 <hr>
 
