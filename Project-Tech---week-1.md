@@ -5,21 +5,20 @@ _Enjoy :)_
 
 <hr>
 
-## Job Stories ~ Ideeën
+## Ideeën
 
 **Game groep**<br>
-As someone who liked playing games, I want to game with fun people, so that gaming becomes more fun and social.
+Voor mensen die opzoek zijn naar een game buddy of een game groep om met elkaar games te kunnen spelen.
 
 **Concert buddies**<br>
-As someone who loves concerts, I want to enjoy them with people that love the artist, so that I’m surrounded with people with the same music state.
+Voor mensen die houden van concerten en opzoek zijn naar andere mensen die mee willen gaan.
 
 **Samen op vakantie gaan**<br>
-As someone who loves to travel, I want to explore with a group of people with the same interests, so that we can explore a country/city together. 
+Voor mensen die graag op vakantie willen met een groep maar zelf geen mensen kennen of vrienden die mee willen.
 
 **Festival hangout**<br>
-As someone who enjoys festivals, I want to spend the time with a lot of people, so that we can enjoy the festival together with like minded people.
+Voor mensen die met meer zielen willen genieten van een festival.
 
 **Walk the dogs**<br>
-As someone who has a dog, I want to walk the dog with other dog owners, so that my dog can play with the other dogs.
-
+Voor mensen die graag met hun hond lopen en andere baasjes en honden willen leren kennen om ze samen uit te laten
 
