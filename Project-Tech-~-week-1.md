@@ -50,13 +50,15 @@ Zoals naar welke artiesten ze luisteren en informatie over hunzelf.
 
 ## Target audience
 **Doelgroep**<br>
-abc
+jongvolwassenen & volwassenen die houden van muziek & concerten die samen met anderen met naar concerten willen gaan van hun favorieten artiesten & bands.
 
 **Wishes**<br>
-abc
+Mensen ontmoeten met zelfde muziek smaak zodat ze samen naar een concert kunnen gaan. Muziek smaken kunnen heel breed zijn dus het is fijn om meerdere mensen te ontmoeten die naar dezelfde artiest luisteren en van de avond te genieten.
 
 **Challenges**<br>
-abc
+* Is de persoon wel echt wie de zegt dat die is. 
+* Eng / spannend om nieuwe / onbekende mensen te ontmoeten
+* Aantrekkelijk maken voor de doelgroep
 
 <hr>
 
