@@ -45,3 +45,23 @@ Zoals naar welke artiesten ze luisteren en informatie over hunzelf.
 * Artiesten/bands kiezen waar je naar luistert.
 * Een foto kunnen uploaden
 * About me schrijven
+
+<hr>
+
+## Target audience
+**Doelgroep**<br>
+abc
+
+**Wishes**<br>
+abc
+
+**Challenges**<br>
+abc
+
+<hr>
+
+## Concept Research
+abc
+
+## Wireframes
+abc
