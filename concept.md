@@ -2,11 +2,12 @@
 Tijdens het brainstormen ben ik op 5 verschillende ideeën gekomen voor de Matching app.
 Dat zijn de volgende ideeën:
 
+_Gekozen idee_ <br>
+**Concert buddies**<br> 
+Voor mensen die houden van concerten en opzoek zijn naar andere mensen die mee willen gaan.
+
 **Game buddies**<br>
 Voor mensen die opzoek zijn naar een game buddy of een game groep om met elkaar games te kunnen spelen.
-
-**Concert buddies**<br>
-Voor mensen die houden van concerten en opzoek zijn naar andere mensen die mee willen gaan.
 
 **Samen op vakantie gaan**<br>
 Voor mensen die graag op vakantie willen met een groep maar zelf geen mensen kennen of vrienden die mee willen.
