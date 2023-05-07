@@ -10,6 +10,11 @@ Tijdens het maken van mijn profiel aanmaken moodboard kwam ik designs tegen van 
 ## Moodboard - Look & feel<br>
 ![Moodboard - Look   feel](https://user-images.githubusercontent.com/118215949/236683204-40914738-75b6-4658-af7f-b90753ec7a00.jpg)
 
+## Hi-fi Wireframes<br>
+https://xd.adobe.com/view/b8fa982b-334a-4c17-b002-4e5db376f573-eda9/
+![Hi-fi wireframes](https://user-images.githubusercontent.com/118215949/236699943-b76dc55b-edff-4dd1-9fe7-2a48bf588d11.png)
+
+
 
 <hr>
 # Design
