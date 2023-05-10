@@ -1,3 +1,9 @@
+## Hi-fi Wireframes<br>
+https://xd.adobe.com/view/b8fa982b-334a-4c17-b002-4e5db376f573-eda9/
+![Hi-fi wireframes](https://user-images.githubusercontent.com/118215949/236699943-b76dc55b-edff-4dd1-9fe7-2a48bf588d11.png)
+
+<hr>
+
 # Interface
 
 Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
