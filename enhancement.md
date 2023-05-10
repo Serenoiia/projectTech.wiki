@@ -4,7 +4,7 @@ Als ik het goed begrijp zorgt Progressive Enhancement er voor dat het op moderne
 
 bron: https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
-<br>
+<hr>
 
 Explain in your own words what a progressive enhancement is. Then document the research you did on your progressive enhancement feature. 
 
