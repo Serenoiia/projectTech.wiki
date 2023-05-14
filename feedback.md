@@ -1,3 +1,44 @@
 # Feedback
 
+## Feedback Wiki Ivo 12-05-23
+Hier in het kort en in steek woorden mijn gekregen feedback:
+
+**Requirement list** <br>
+Requirement list goed stuk compleet en moscow kleine tip. Oftewel minimum maken en wat als ik tijd over heb de anderen.
+Ook Voor jezelf fijner. 
+
+**Concept research** <br>
+Het stuk concept research is een sterk stuk. 
+Misschein klein hoofdstukje met conclusie. Door deze sites wat waren goede en slechte ideeen. Dus eig wat neem ik mee.
+
+**Target Audience** <br>
+Target audience misschien wat meer mee kunnen doen. <br>
+Wat beter kunnen onderzoeken. 
+
+**Research**<br>
+Voornamelijk hoe ik het ga gebruiken en hoe ik het intipiteer. Git strategie.
+
+**Templating** <br>
+Onderzoek mist nog een deel. Denk aan:
+Wat is het <br>
+Hoe werkt het <br>
+Verschillende uitleggen <br>
+Vergelijken <br>
+Waarom ik deze heb gekozen <br>
+
+
+**Toetsing back-end** <br>
+Vooral vragen code uitleggen <br>
+Back-end samen naar code kijken. Wat doet dit waarom zo en of je de code kan uitleggen. Waarom het werkt zoals het werkt. Beetje door de stappen heen kan praten.
+
+**Toetsing Project-tech** <br>
+Wiki, concept en research. 
+Hoe je git gebruikt hebt <br>
+Hoe je met een linter aan de slag bent gegaan en hoe je dat hebt toegeapst <br>
+Hoe je met code kwaliteit bent omgegaan.
+
+
+
+
+<hr>
 This page can be used to document feedback your received from teachers or students.
