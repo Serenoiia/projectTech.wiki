@@ -41,7 +41,7 @@ Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast 
 
 
 **Bron:**<br>
-Getting started: https://docs.genius.com/#/getting-started-h1
+Getting started: https://docs.genius.com/#/getting-started-h1 <br>
 Authentication: https://docs.genius.com/#/authentication-h1 <br>
 Artists: https://docs.genius.com/#artists-h2
 
