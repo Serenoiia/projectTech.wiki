@@ -15,11 +15,26 @@ Het font wat ik ga gebruiken is het Google font Unbounded. Persoonlijk vond ik d
 <img width="1912" alt="Schermafbeelding 2023-05-15 om 21 58 06" src="https://github.com/Serenoiia/projectTech/assets/118215949/5b823f98-2972-41b4-b2b1-b1b53d623bce">
 
 ## Extensions
-* vscode-pets
-* Prettier
-* Github code pilot
+### vscode-pets
+Je kan natuurlijk niet coderen zonder de beste extensie die er bestaat. **_vscode-pets_**
+Het maakt het coderen een stuk leuker ook al vergeet je soms dat ze er zijn maar als je naar je diertjes kijkt wordt je er spontaan blij van. Of het me nou helpt met coderen is een andere vraag maar het is leuk om te hebben :)
+
+### Prettier
+Prettier vind ik heel handig aangezien het mijn code netjes zet. In Vscode heb je er ook een zitten door een toetscombinatie maar die vergeet ik steeds dus daarom is Prettier ideaal. Elke keer als ik save wordt mijn code netjes uitgelijnd. Eventueel zou ik ook nog extra aanpassingen kunnen maken zodat sommige onderdelen van mijn code anders worden geformatteerd.
+
+
+### Github code pilot
+Dit is gewoon zo handig met code. Het is een AI die als je typt je code aanraad die jij misschien wil gebruiken. Denk aan voor een h1 bij de css geeft die gelijk de optie van bold en kleur bijvoorbeeld en als je bezig bent met een functie maakt die hem zelf af als je er even niet meer uitkomt. Het antwoord is misschien niet altijd waar je naar opzoek bent maar als je vast loopt of je code makkelijker wil typen is het heel handig om te gebruiken.
+
+### Auto Rename Tag
+De naam geeft het al weg als je een tag binnen je code wil veranderen dan zorgt deze extensie er gelijk voor dat het andere deel dus gelijk wordt aangepast. Dus inplaats van het handmatig aan beide kanten aan te passen en het verongeluk vergeten past die het gelijk bij beide kanten aan!
+
+<img width="50%" alt="Auto-Rename-Tag 2023-05-15 om 21 58 06" src="https://github.com/formulahendry/vscode-auto-rename-tag/raw/HEAD/images/usage.gif">
+
+Bron: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag
+
 * CSS peak
-* Auto Rename Tag
+
 
 <hr>
 
