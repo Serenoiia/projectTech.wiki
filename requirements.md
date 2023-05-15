@@ -2,9 +2,10 @@
 Ik ga verder met het profiel aanmaken onderdeel.
 Hier vult de gebruiker algemene informatie in over zichzelf.
 Zoals naar welke artiesten ze luisteren en informatie over hunzelf.
-* Naam in kunnen vullen
+* Naam invullen
 * Nummer invullen
 * Leeftijd invullen
+* Nummer Verificatie
 * Artiesten/bands kiezen waar je naar luistert. (later aanpasbaar)
 * Een foto kunnen uploaden (later aanpasbaar)
 * About me schrijven (later aanpasbaar)
