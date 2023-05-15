@@ -37,7 +37,7 @@ Hoe je git gebruikt hebt <br>
 Hoe je met een linter aan de slag bent gegaan en hoe je dat hebt toegeapst <br>
 Hoe je met code kwaliteit bent omgegaan.
 
-
+<br><br>
 ## Feedback 15-05-23 Robbert
 Inplaats van Spotify API een Genius API 
 Hoeft niet perfect te zijn maar laten zien dat het kan.
