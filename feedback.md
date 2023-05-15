@@ -38,6 +38,16 @@ Hoe je met een linter aan de slag bent gegaan en hoe je dat hebt toegeapst <br>
 Hoe je met code kwaliteit bent omgegaan.
 
 
+## Feedback 15-05-23 Robbert
+Inplaats van Spotify API een Genius API 
+Hoeft niet perfect te zijn maar laten zien dat het kan.
+
+Voor onderzoek documentatie
+LSD:
+Oberservatie
+Wat is dit
+Wat ik er mee gedaan
+Wat neem ik er van mee
 
 
 <hr>
