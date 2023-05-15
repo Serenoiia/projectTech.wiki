@@ -56,15 +56,22 @@ Als laatste ben ik nog gaan kijken naar een discord server van de band Palaye Ro
 Tijdens mijn onderzoek heb ik gemerkt dat er hele handige onderdelen tussen zitten maar ook onderdelen die ik persoonlijk niet zo goed vond. Per app waren deze verschillend. 
 
 **Goede ideeën** <br>
-Wat ik handig vond was de nummer verificatie zodat er wordt gezorgd dat er niet veel fake accounts worden aangemaakt aangezien de meeste mensen maar 1 mobiel en nummer hebben. Ook vond ik het heel handig dat je uit verschillende interesses kan kiezen. Ook het idee van je profiel zo aanpassen dat het helemaal eigen wordt. En natuurlijk de chat functies om met elkaar te kunnen praten.
+Wat ik handig vind is de nummer verificatie zodat fake accounts tegen worden gegaan. De meeste mensen hebben namelijk 1 mobiel en 1 nummer. Wat ik ook handig vindt is dat je uit verschillende interesses kan kiezen hierdoor maak je het een stuk persoonlijker naast alleen een foto en bio. Ook het idee van je profiel zo aanpassen dat het eigen wordt en je zo je zelf kan weergeven. En natuurlijk de chat functies om met elkaar te kunnen praten.
 
 **Slechte ideen:** <br>
-Bumble: aanmeldingsformulier proces heeft te veel stappen bestond. 
-Hinge: zoveel prompts dat je niet weet wat je moet kiezen en welke er waren. 
-Amino: Het hele interface is niet gebruiksvriendelijk er kwam te veel op je af.
-Discord: zo veel kanalen die ongelezen zijn en je kan niet iets makkelijk terug vinden.
+Naast de goede ideeën liep ik ook tegen "slechte" ideeën aan:
+* Bumble: aanmeldingsformulier proces heeft te veel stappen bestond. 
+* Hinge: zoveel prompts dat je niet weet wat je moet kiezen en welke er waren. 
+* Amino: Het hele interface is niet gebruiksvriendelijk er kwam te veel op je af.
+* Discord: zo veel kanalen die ongelezen zijn en je kan niet iets makkelijk terug vinden.
 
 **Wat neem ik mee** <br>
+Wat ik mee ga nemen naar mijn feature is het volgende:
+* Leeftijd invullen
+* Profiel foto uploaden
+* Interesses als Artiesten/band verwerken
+* About me schrijven
+* Als ik tijd ervoor heb de verificatie 
 
 
 <hr>
