@@ -53,9 +53,16 @@ Als laatste ben ik nog gaan kijken naar een discord server van de band Palaye Ro
 ![Discord](https://user-images.githubusercontent.com/118215949/233860090-f2726c8b-7d6c-4c80-80d6-cf144e9bd6ed.jpg)
 
 ## Conclusie
-**Goede ideeën:** <br>
+Tijdens mijn onderzoek heb ik gemerkt dat er hele handige onderdelen tussen zitten maar ook onderdelen die ik persoonlijk niet zo goed vond. Per app waren deze verschillend. 
+
+**Goede ideeën** <br>
+Wat ik handig vond was de nummer verificatie zodat er wordt gezorgd dat er niet veel fake accounts worden aangemaakt aangezien de meeste mensen maar 1 mobiel en nummer hebben. Ook vond ik het heel handig dat je uit verschillende interesses kan kiezen. Ook het idee van je profiel zo aanpassen dat het helemaal eigen wordt. En natuurlijk de chat functies om met elkaar te kunnen praten.
 
 **Slechte ideen:** <br>
+Bumble: aanmeldingsformulier proces heeft te veel stappen bestond. 
+Hinge: zoveel prompts dat je niet weet wat je moet kiezen en welke er waren. 
+Amino: Het hele interface is niet gebruiksvriendelijk er kwam te veel op je af.
+Discord: zo veel kanalen die ongelezen zijn en je kan niet iets makkelijk terug vinden.
 
 **Wat neem ik mee** <br>
 
