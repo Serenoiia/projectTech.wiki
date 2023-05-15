@@ -1,5 +1,41 @@
 # API's
 
+## Third party API's 
+Uitleggen wat het is
+
+### Muziek API's
+Aangezien mijn concept gaat over concerten en ik in mijn feature een lijst met artiesten en band wil gebruiken ben ik opzoek gegaan naar een muziek API. Al snel kwam ik de API van Spotify en Genius tegen. Maar nu is de vraag welke ga ik gebruiken en hoe zit het in elkaar?
+
+### Spotify <br>
+Door de API van Spotify kan je de meta data krijgen van de content, playlist aanpassen en maken, recommandaties krijgen en nummers afslepen. Hieruit kan ik dus een lijst halen van Artiesten ene bands vanwege de content meta data. Om deze date te krijgen moet je via je Spotify account een app maken en een access token aanvragen. Voor de Access token heb je een client id & client secret nodig van de app om het te kunnen laten werken. (zie diagram hieronder). <br><br>
+<img width="40%" alt="auth-client-credentials" src="https://github.com/Serenoiia/projectTech/assets/118215949/748ad3c1-059f-47da-8e8c-21efce47006f">
+
+De code taal die ze hervoor gebruiken is cURL dus niet iets wat bij mij bekend is. Het is blijkbaar een command line tool en data voor url's. In elk geval dat staat op hun site meer dan dat kan ik er niet uithalen. Verder kan je via de API meerdere artiesten selecteren maar ik probeer de documentatie ervan te begrijpen maar voor mij is het heel onduidelijk hoe je het nou gebruikt. Daarnaast heb je een maximum van 50 ID oftewel 50 artiesten en het liefst heb ik er meer.
+
+**Bronnen:** <br>
+Getting started: https://developer.spotify.com/documentation/web-api/tutorials/getting-started<br>
+Client Credentials Flow: https://developer.spotify.com/documentation/web-api/tutorials/client-credentials-flow<br>
+cURL: https://curl.se <br>
+Artists: https://developer.spotify.com/documentation/web-api/reference/get-multiple-artists 
+
+
+### Genius <br>
+Hoe werkt het
+
+**Vergelijking**
+Spotify vs Genius
+
+
+**Gekozen API**
+Genius
+
+
+
+
+
+
+<hr>
+
 Write about what client or third party you researched and why you used specific API's for your feature.
 
 * What web API's did you find that could be implemented in your project?
