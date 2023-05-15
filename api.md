@@ -18,7 +18,7 @@ Artists: https://developer.spotify.com/documentation/web-api/reference/get-multi
 <br>
 
 ## Genius <br>
-Voor Genius heb je net zoals bij Spotify een account nodig om de API te kunnen laten werken. Ook hier maak je een App en krijg je een `client_id` en `client_secret`  die je gaat gebruiken om je site te herkennen. Alleen hier heb je ook een `redirect_uri`. Om data te krijgen vane en artiest gebruik je hier de `GET /artists/:id`. Deze API gebruik `JSON` als response taal. En dit gebruiken we ook tijdens ons project en ben ik en beetje bekend mee. Hieronder staat een voorbeeld van hoe het gebruikt wordt:
+Voor Genius heb je net zoals bij Spotify een account nodig om de API te kunnen laten werken. Ook hier maak je een App en krijg je een `client_id` en `client_secret`  die je gaat gebruiken om je site te herkennen. Alleen hier heb je ook een `redirect_uri`.  Deze API gebruik `JSON` als response taal. En dit gebruiken we ook tijdens ons project en ben ik en beetje bekend mee. Hieronder staat een voorbeeld van hoe het gebruikt wordt:
 
 ```json
 GET https://api.genius.com/web_pages/lookup?canonical_url=http://example.com
@@ -35,8 +35,15 @@ GET https://api.genius.com/web_pages/lookup?canonical_url=http://example.com
   }
 }
 ```
-**Bron:**
-https://docs.genius.com/#/authentication-h1
+
+Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast de ID moet je ook de text_format invullen. Om te zien welke dat te zijn moet ik eerst een account aan maken.
+
+
+
+**Bron:**<br>
+Getting started: https://docs.genius.com/#/getting-started-h1
+Authentication: https://docs.genius.com/#/authentication-h1 <br>
+Artists: https://docs.genius.com/#artists-h2
 
 ## Vergelijking
 Spotify vs Genius
