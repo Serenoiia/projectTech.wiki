@@ -36,7 +36,11 @@ GET https://api.genius.com/web_pages/lookup?canonical_url=http://example.com
 }
 ```
 
-Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast de ID moet je ook de text_format invullen. Om te zien welke dat te zijn moet ik eerst een account aan maken.
+Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast de ID moet je ook de text_format invullen. Om te zien welke dat zijn moet ik eerst een account aan maken. AN wat verder onderzoek ben ik erachter gekomen dat de volgende data opgehaald kan worden:
+* Annotaties van lyrics aanpassen, markeren en bekijken
+* Upvotes en Downvotes
+* Diepere info van de lyrics annotaties
+* Zoeken door de meta data van Genius.
 
 
 
@@ -44,15 +48,21 @@ Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast 
 Getting started: https://docs.genius.com/#/getting-started-h1 <br>
 Authentication: https://docs.genius.com/#/authentication-h1 <br>
 Artists: https://docs.genius.com/#artists-h2
+4 primaire functies van genius API: https://rapidapi.com/blog/top-free-music-data-apis/
 
 ## Vergelijking
-Spotify vs Genius
+* Beide API's hebben een account nodig
+* Van beide API's moet er een app gemaakt worden via hun account. 
+* Spotify heeft een uitgebreidere uitleg en info.
+* Genius heeft weinig uitleg en info
+* Spotify gebruik sURL
+* Genius gebruikt JSON
+* Spotify heeft veel voorbeelden
+* Genius zijn voorbeelden zie je alleen als je een account heb
 
 
 **Gekozen API**
-Genius
-
-
+Pas als ik beide API's heb gebruikt kan ik beslissen wat mij handiger lijkt om te gebruiken.
 
 
 
