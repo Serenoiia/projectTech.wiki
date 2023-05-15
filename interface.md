@@ -11,6 +11,9 @@ https://xd.adobe.com/view/b8fa982b-334a-4c17-b002-4e5db376f573-eda9/
 
 ## Hi-fi Wireframes Final<br>
 Na dat ik wat feedback heb gehad heb ik besloten om van de verschillende sections toch wel pagina's te maken zodat het voor mezelf ook wat makkelijker wordt. Daarnaast heb ik nog kleine aanpassingen gemaakt in het design en de flow om het beter te maken.
+https://xd.adobe.com/view/31552a6f-4e16-4021-a630-8f3f5a891b83-6406/
+![Hi-fi wireframes –final](https://github.com/Serenoiia/projectTech/assets/118215949/df0eebb0-53f0-40a5-b5b2-3f26cb252b11)
+
 
 <hr>
 
