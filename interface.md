@@ -1,4 +1,6 @@
 ## Napkin Wireframes<br>
+Hier moet ik ze nog in zetten whoops
+
 
 ## Hi-fi Wireframes v1<br>
 Mijn plan is om door verschillende stappen heen te lopen om je profiel aan te maken. 
