@@ -1,6 +1,14 @@
-## Hi-fi Wireframes<br>
+## Napkin Wireframes<br>
+
+## Hi-fi Wireframes v1<br>
+Mijn plan is om door verschillende stappen heen te lopen om je profiel aan te maken. 
+Dit wil ik doen door meerdere sections te gebruiken en die naast elkaar te zetten om er door heen te gaan.
 https://xd.adobe.com/view/b8fa982b-334a-4c17-b002-4e5db376f573-eda9/
 ![Hi-fi wireframes](https://user-images.githubusercontent.com/118215949/236699943-b76dc55b-edff-4dd1-9fe7-2a48bf588d11.png)
+
+
+## Hi-fi Wireframes Final<br>
+Na dat ik wat feedback heb gehad heb ik besloten om van de verschillende sections toch wel pagina's te maken zodat het voor mezelf ook wat makkelijker wordt. Daarnaast heb ik nog kleine aanpassingen gemaakt in het design en de flow om het beter te maken.
 
 <hr>
 
