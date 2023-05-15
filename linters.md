@@ -1,5 +1,8 @@
 ## Clean Code JavaScript concepts
 
+ ```js
+const yyyymmdstr = moment().format("YYYY/MM/DD");
+ ``` 
 1. Use meaningful and pronounceable variable names <br>
 2. Don't add unneeded context <br>
 3. Function names should say what they do<br>
