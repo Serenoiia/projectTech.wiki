@@ -1,5 +1,5 @@
 ## Moodboard - profiel aanmaken
-Om een beetje een indruk te krijgen van hoe andere designers en apps een profiel aanmaken ben ik gaan kijken naar voorbeelden om die ,ee te kunnen nemen naar mijn wireframes. <br>
+Om een beetje een indruk te krijgen van hoe andere designers en apps een profiel aanmaken ben ik gaan kijken naar voorbeelden om die ,ee te kunnen nemen naar mijn wireframes. <br><br>
 ![Moodboard - profiel aanmaken](https://user-images.githubusercontent.com/118215949/236683163-8df28881-de12-40d7-9a41-e3933bcc8a16.jpg)
 
 
@@ -9,7 +9,7 @@ Tijdens het maken van mijn profiel aanmaken moodboard kwam ik designs tegen van 
 ![Onboarding Wireframe - Abstract UI – 1](https://user-images.githubusercontent.com/118215949/236683187-297f2db8-faf8-4b6b-bc1e-55fba000adb8.png)
 
 ## Moodboard - Look & feel
-Om inspiratie te krijgen hoe mijn wireframes eruit komen te zien heb ik nog een moodboard gemaakt zodat ik weet welke kant ik op kan gaan qua design.<br>
+Om inspiratie te krijgen hoe mijn wireframes eruit komen te zien heb ik nog een moodboard gemaakt zodat ik weet welke kant ik op kan gaan qua design.<br><br>
 ![Moodboard - Look   feel](https://user-images.githubusercontent.com/118215949/236683204-40914738-75b6-4658-af7f-b90753ec7a00.jpg)
 
 <hr>
