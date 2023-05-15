@@ -14,8 +14,12 @@ Het font wat ik ga gebruiken is het Google font Unbounded. Persoonlijk vond ik d
 <br><br>
 <img width="1912" alt="Schermafbeelding 2023-05-15 om 21 58 06" src="https://github.com/Serenoiia/projectTech/assets/118215949/5b823f98-2972-41b4-b2b1-b1b53d623bce">
 
-## Themas en Font's
-
+## Extensions
+* vscode-pets
+* Prettier
+* Github code pilot
+* CSS peak
+* Auto Rename Tag
 
 <hr>
 
