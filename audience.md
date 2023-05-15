@@ -14,6 +14,28 @@ Mensen ontmoeten met zelfde muziek smaak zodat ze samen naar een concert kunnen 
 * Eng / spannend om nieuwe / onbekende mensen te ontmoeten
 * Aantrekkelijk maken voor de doelgroep
 
+## Interview Concert liefhebber
+Om nog een duidelijker beeld te krijgen van wat de wishes en challenges zijn van concert liefhebbers heb ik een interview gehouden.
+Melissa is een concert liefhebber en gaat vaak naar concerten zowel alleen als met vrienden.
+
+**Ga jij liever alleen of met vrienden naar concerten en waarom?** <br>
+antwoord
+ 
+**Als jij opzoek bent naar een concert buddy waar zoek je dan naar?** <br>
+antwoord
+
+**Stel je voor er is een app waarmee je mensen kan vinden om naar concerten te gaan zou jij het gebruiken en waarom?** <br>
+antwoord
+
+**Zou je de app gebruiken om echt met mensen naar concerten te gaan of puur om met de fanbase te praten?** <br>
+antwoord
+
+**Wat zorgt ervoor dat als je een met concert buddy naar een concert wil gaan dat het vertrouwd voelt?** <br>
+antwoord
+
+**Hoe zou ik zo'n app aantrekkelijk kunnen maken voor de doelgroep volgens jou?** <br>
+antwoord
+
 <hr>
 
 Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc. 
