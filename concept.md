@@ -18,7 +18,7 @@ Voor mensen die met meer zielen willen genieten van een festival.
 **Walk the doggo's**<br>
 Voor mensen die graag met hun hond lopen en andere baasjes en honden willen leren kennen om ze samen uit te laten
 
-
+<br><br>
 ## Concept Research
 Om een beter beeld te krijgen van hoe een matching app werkt ben ik verschillende dating apps gaan downloaden om te kijken hoe het proces van het aanmaken van een profiel verloopt. Want hoe leer je iemand beter kennen dan door een dating app :)
 
