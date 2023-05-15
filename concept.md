@@ -52,6 +52,14 @@ Je kan je profiel foto, achtergrond foto's, profiel kleur, bio, posts en status 
 Als laatste ben ik nog gaan kijken naar een discord server van de band Palaye Royale. Deze discord server is dit jaar zelf door hun opgericht voor hun Fan base. Hier kunnen hun fans met elkaar praten over van alles en nog wat. Vroeger hadden ze kanalen per land maar ze zijn overgegaan om alles per festival & headliners te doen. Hier kan de fan base met elkaar praten en elkaar ontmoeten. Ik zag ook toen ze in Februari een concert hadden in Amsterdam dat er ook gevraagd werd of mensen samen naar het concert wouden gaan of elkaar wouden ontmoeten.
 ![Discord](https://user-images.githubusercontent.com/118215949/233860090-f2726c8b-7d6c-4c80-80d6-cf144e9bd6ed.jpg)
 
+## Conclusie
+**Goede ideeën:** <br>
+
+**Slechte ideen:** <br>
+
+**Wat neem ik mee** <br>
+
+
 <hr>
 
 Write about your ideas and concepts you have come up with for the matching application.
