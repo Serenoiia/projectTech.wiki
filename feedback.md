@@ -48,7 +48,3 @@ LSD:
 * Wat is dit
 * Wat ik er mee gedaan
 * Wat neem ik er van mee
-
-
-<hr>
-This page can be used to document feedback your received from teachers or students.
