@@ -3,7 +3,7 @@
 ## Third party API's 
 De naam zegt het al een beetje. De Third party API's halen data op van een externe database die door andere al zijn gemaakt en je leven een stuk makkelijker maken. Aangezien mijn concept gaat over concerten en ik in mijn feature een lijst met artiesten en band wil gebruiken ben ik opzoek gegaan naar een muziek API. Om dus zelf zo'n hele lijst te maken gaat mij veel werk kosten dus i9k ben opzoek gegaan. Al snel kwam ik de API van Spotify en Genius tegen. Maar nu is de vraag welke ga ik gebruiken en hoe zit het in elkaar?
 
-## Spotify <br>
+### Spotify 
 Door de API van Spotify kan je de meta data krijgen van de content, playlist aanpassen en maken, recommandaties krijgen en nummers afslepen. Hieruit kan ik dus een lijst halen van Artiesten ene bands vanwege de content meta data. Om deze date te krijgen moet je via je Spotify account een app maken en een access token aanvragen. Voor de Access token heb je een `client_id` en `client_secret` nodig van de app om het te kunnen laten werken. (zie diagram hieronder). <br><br>
 <img width="40%" alt="auth-client-credentials" src="https://github.com/Serenoiia/projectTech/assets/118215949/748ad3c1-059f-47da-8e8c-21efce47006f">
 
@@ -17,7 +17,7 @@ Artists: https://developer.spotify.com/documentation/web-api/reference/get-multi
 
 <br>
 
-## Genius <br>
+### Genius 
 Voor Genius heb je net zoals bij Spotify een account nodig om de API te kunnen laten werken. Ook hier maak je een App en krijg je een `client_id` en `client_secret`  die je gaat gebruiken om je site te herkennen. Alleen hier heb je ook een `redirect_uri`.  Deze API gebruik `JSON` als response taal. En dit gebruiken we ook tijdens ons project en ben ik en beetje bekend mee. Hieronder staat een voorbeeld van hoe het gebruikt wordt:
 
 ```json
@@ -50,7 +50,7 @@ Authentication: https://docs.genius.com/#/authentication-h1 <br>
 Artists: https://docs.genius.com/#artists-h2
 4 primaire functies van genius API: https://rapidapi.com/blog/top-free-music-data-apis/
 
-## Vergelijking
+### Vergelijking
 * Beide API's hebben een account nodig
 * Van beide API's moet er een app gemaakt worden via hun account. 
 * Spotify heeft een uitgebreidere uitleg en info.
@@ -61,7 +61,7 @@ Artists: https://docs.genius.com/#artists-h2
 * Genius zijn voorbeelden zie je alleen als je een account heb
 
 
-## Gekozen API
+### Gekozen API
 Pas als ik beide API's heb gebruikt kan ik beslissen wat mij handiger lijkt om te gebruiken.
 
 
