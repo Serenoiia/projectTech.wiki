@@ -61,7 +61,7 @@ Artists: https://docs.genius.com/#artists-h2
 * Genius zijn voorbeelden zie je alleen als je een account heb
 
 
-**Gekozen API**
+## Gekozen API
 Pas als ik beide API's heb gebruikt kan ik beslissen wat mij handiger lijkt om te gebruiken.
 
 
