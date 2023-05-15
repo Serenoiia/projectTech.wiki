@@ -62,7 +62,7 @@ Artists: https://docs.genius.com/#artists-h2
 
 
 ### Gekozen API
-Op dit moment denk ik dat ik toch voor de Spotify API ga. Voor beide API's heb ik toch een account nodig en moet het een app worden dus in dat geval verschilt het niet heel veel. Maar naar mijn mening is de Genius API meer voor muziek lyrics. Wat ook bijdraagt aan mijn keuze is dat er op YouTube zogoed als geen Genius API videos te vinden zijn maar wel genoeg van Spotify.
+Op dit moment denk ik dat ik toch voor de Spotify API ga. Voor beide API's heb ik toch een account nodig en moet het een app worden dus in dat geval verschilt het niet heel veel. Maar naar mijn mening is de Genius API meer voor muziek lyrics. Wat ook bijdraagt aan mijn keuze is dat er op YouTube zogoed als geen Genius API videos te vinden zijn maar wel genoeg van Spotify. Het nadeel is wel dat ik maar maximaal 50 artiesten kan gebruiken maar dan kan ik wel laten zien dat het werkt.
 
 
 
