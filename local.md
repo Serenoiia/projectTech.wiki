@@ -47,7 +47,7 @@ Nu hoef ik niet meer bang te zijn dat ik woorden verkeerd aan het typen ben of g
 
 
 **Bronnen:** <br>
-Extensions: https://x-team.com/blog/best-vscode-extensions/
+Extensions: https://x-team.com/blog/best-vscode-extensions/  <br>
 Auto Rename Tag: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag <br>
 
 <hr>
