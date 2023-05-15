@@ -56,7 +56,11 @@ Als laatste ben ik nog gaan kijken naar een discord server van de band Palaye Ro
 Tijdens mijn onderzoek heb ik gemerkt dat er hele handige onderdelen tussen zitten maar ook onderdelen die ik persoonlijk niet zo goed vond. Per app waren deze verschillend. 
 
 **Goede ideeën** <br>
-Wat ik handig vind is de nummer verificatie zodat fake accounts tegen worden gegaan. De meeste mensen hebben namelijk 1 mobiel en 1 nummer. Wat ik ook handig vindt is dat je uit verschillende interesses kan kiezen hierdoor maak je het een stuk persoonlijker naast alleen een foto en bio. Ook het idee van je profiel zo aanpassen dat het eigen wordt en je zo je zelf kan weergeven. En natuurlijk de chat functies om met elkaar te kunnen praten.
+Wat ik handig vind is het volgende:
+* de nummer verificatie zodat fake accounts tegen worden gegaan. De meeste mensen hebben namelijk 1 mobiel en 1 nummer. 
+* Dat je uit verschillende interesses kan kiezen waardoor je het persoonlijker maakt naast alleen een foto en een bio. 
+* Het idee van je profiel zo aanpassen dat het eigen wordt en je zo je zelf kan weergeven. 
+* En natuurlijk de chat functies om met elkaar te kunnen praten maar dat hoort niet bij mijn feature.
 
 **Slechte ideen:** <br>
 Naast de goede ideeën liep ik ook tegen "slechte" ideeën aan:
@@ -71,7 +75,7 @@ Wat ik mee ga nemen naar mijn feature is het volgende:
 * Profiel foto uploaden
 * Interesses als Artiesten/band verwerken
 * About me schrijven
-* Als ik tijd ervoor heb de verificatie 
+* Als ik er tijd ervoor heb de verificatie 
 
 
 <hr>
