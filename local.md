@@ -26,15 +26,29 @@ Prettier vind ik heel handig aangezien het mijn code netjes zet. In Vscode heb j
 ### Github code pilot
 Dit is gewoon zo handig met code. Het is een AI die als je typt je code aanraad die jij misschien wil gebruiken. Denk aan voor een h1 bij de css geeft die gelijk de optie van bold en kleur bijvoorbeeld en als je bezig bent met een functie maakt die hem zelf af als je er even niet meer uitkomt. Het antwoord is misschien niet altijd waar je naar opzoek bent maar als je vast loopt of je code makkelijker wil typen is het heel handig om te gebruiken.
 
+
+<img width="50%" alt="Github-code-pilot" src="https://res.cloudinary.com/dukp6c7f7/image/upload/f_auto,fl_lossy,q_auto/s3-ghost//2023/02/Github-Copilot.gif">
+
 ### Auto Rename Tag
 De naam geeft het al weg als je een tag binnen je code wil veranderen dan zorgt deze extensie er gelijk voor dat het andere deel dus gelijk wordt aangepast. Dus inplaats van het handmatig aan beide kanten aan te passen en het verongeluk vergeten past die het gelijk bij beide kanten aan!
 
-<img width="50%" alt="Auto-Rename-Tag 2023-05-15 om 21 58 06" src="https://github.com/formulahendry/vscode-auto-rename-tag/raw/HEAD/images/usage.gif">
+<img width="50%" alt="Auto-Rename-Tag" src="https://github.com/formulahendry/vscode-auto-rename-tag/raw/HEAD/images/usage.gif">
 
-Bron: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag
 
-* CSS peak
+### CSS peak
+Deze etentje gebruik ik nu nog niet echt maar tijdens het team gedeelte lijkt deze mij ontzettend handig. Je kan hier namelijk mee inde HTMl op een element klikken en daarvan de css vinden. Als je veel en grote code bestanden heb kan het wel even duren voordat je de css heb gevonden die erbij hoort en dit maakt het een stuk makkelijker.
 
+<img width="50%" alt="css-peak" src="https://res.cloudinary.com/dukp6c7f7/image/upload/f_auto,fl_lossy,q_auto/s3-ghost//2019/02/CSS-Peek.gif">
+
+
+### Code spell checker
+Van mezelf weet ik dat in ontzettend goed kan typen met allemaal fouten dus deze extensie maakt mijn leven een stuk makkelijker. 
+Nu hoef ik niet meer bang te zijn dat ik woorden verkeerd aan het typen ben of grote spelfouten maak.
+
+
+** Bronnen: ** <br>
+Extensions: https://x-team.com/blog/best-vscode-extensions/
+Auto Rename Tag: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag <br>
 
 <hr>
 
