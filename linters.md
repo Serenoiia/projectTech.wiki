@@ -1,3 +1,16 @@
+## Clean Code JavaScript concepts
+
+1. Use meaningful and pronounceable variable names <br>
+2. Don't add unneeded context <br>
+3. Function names should say what they do<br>
+4. Don't use flags as function parameters<br>
+5. Error Handling
+6. Use consistent capitalization
+7. Comments
+
+
+<hr>
+
 # Linters
 
 Write about how you implemented linters and how you researched them.
