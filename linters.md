@@ -8,7 +8,7 @@
 6. Use consistent capitalization
 7. Comments
 
-
+Bron: https://github.com/ryanmcdermott/clean-code-javascript
 <hr>
 
 # Linters
