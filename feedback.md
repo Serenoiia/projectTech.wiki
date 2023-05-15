@@ -42,12 +42,12 @@ Hoe je met code kwaliteit bent omgegaan.
 Inplaats van Spotify API een Genius API 
 Hoeft niet perfect te zijn maar laten zien dat het kan.
 
-Voor onderzoek documentatie
+Voor onderzoek documentatie<br>
 LSD:
-Oberservatie
-Wat is dit
-Wat ik er mee gedaan
-Wat neem ik er van mee
+* Oberservatie
+* Wat is dit
+* Wat ik er mee gedaan
+* Wat neem ik er van mee
 
 
 <hr>
