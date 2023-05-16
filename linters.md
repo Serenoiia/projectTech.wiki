@@ -4,7 +4,7 @@ Linters helpen je bij het vinden en oplossen van syntaxfouten, bugs en andere pr
 ### ESlint
 ESLint is een tool die je helpt bij het vinden en oplossen van problemen in JavaScript. Het maakt gebruik van een verzameling van rules die allemaal een andere functionaliteit bieden en aangepast kunnen worden. Door deze regels zorgt ESLint ervoor dat de kwaliteit van de code verbeterd en dat er consistent wordt gecodeerd. Het helpt je om fouten te vinden en die te corrigeren. Ook zorgt het als je binnen een team werkt voor een vaste coderingsstijl.
 
-### Ander
+### JSLint
 Hoe werkt het
 
 ### Voordelen en nadelen
@@ -12,34 +12,39 @@ Opsomming per linter
 
 
 ### Gekozen Linters
-aangezien ESLint wordt aangeraden en het mij ook een fijn programma lijkt ga ik deze gebruiken. Alleen ik heb het geïnstalleerd en het proberen te snappen maar er is niet echt iets uitgekomen. Dus momenteel gebruik ik geen Linter. Maar ik gebruik wel Github Codepilot voor mijn code ook al is het geen Linter.
+Aangezien ESLint wordt aangeraden en het mij ook een fijn programma lijkt ga ik deze gebruiken. Alleen ik heb het geïnstalleerd en het proberen te snappen maar er is niet echt iets uitgekomen. Dus momenteel gebruik ik geen Linter. Maar ik gebruik wel Github Codepilot voor mijn code ook al is het geen Linter.
 
 
 <br><br>
 
 # Formatters
-Een Formatter zorgt ervoor dat de code er netjes uit gaat zien. Hierdoor zorg je ervoor dat je code er netjes en leesbaar uitziet. Zowel voor jezelf als voor andere mensen waarmee je samen werkt.
+Een Formatter zorgt ervoor dat code op een overzichtelijke manier wordt weergegeven. Hierdoor ziet het er netjes en leesbaar uitziet. Dit helpt jezelf en anderen bij het begrijpen van de code.
 
-### Prettier
-[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode&ssr=false#overview) zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels die je eventueel ook zelf kan toevoegen. Je kan ervoor kiezen om een keyboard short cut te gebruiken of het in te stellen dat als je de code saved dat het dan automatisch gaat. Het geld niet alleen voor de HTML maar voor veel soorten bestanden. Namelijk ook de JavaScript, JSON, CSS, SCSS en Markdown. En nog een aantal andere maar die gebruik ik dit project niet of ken ik niet. 
-
+<br><br>
 <img width="1912" alt="prettier" src="https://github.com/Serenoiia/projectTech/assets/118215949/956740de-a517-4eb1-914b-4fa0bfc5cc7a">
 
-### Beautify
-Net zoals Prettier maak [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) je code netjes. Alleen hier kan je niet je eigen regels aan toevoegen. 
-Daarnaast kan je alleen de javascript, JSON, CSS, Sass, en HTML formaten en geen andere code talen. Om de Formatter te laten werken moet je de keyboard short cut `cmd+b` gebruiken.
+### Prettier
+[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode&ssr=false#overview) zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels, die je eventueel zelf kunt aanpassen. Je kunt ervoor kiezen om een keyboard short cut te gebruiken of in te stellen dat de code automatisch wordt geformatteerd bij het opslaan. Prettier wordt niet alleen bij HTML gebruikt maar ook bij JavaScript, JSON, CSS, SCSS en Markdown. Er zijn nog andere code languages die Prettier ondersteunt, maar die gebruik ik in dit project niet of ken ik niet.
 
+**Voordelen**<br>
+* Het is gratis
+* je kan de Formatter regels aanpassen.
+* Werkt bij 15 code langgages
+* Je kan via plug-ins regels toevoegen.
+
+<br><br>
 <img width="1912" alt="beautify" src="https://github.com/Serenoiia/projectTech/assets/118215949/80725f4e-d63f-4645-8d62-af9566d39116">
 
-### Voordelen
-* Beide Formatters zijn gratis
-* Prettier kan je Formatter regels aanpassen.
-* Prettier heeft 15 code langgages
-* Prettier heeft plug-ins
+### Beautify
+Net zoals Prettier zorgt [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) ervoor dat je code er netjes uitziet. Het verschil is dat je geen eigen regels kunt toevoegen. Daarnaast kan Beautify alleen worden toegepast op JavaScript, JSON, CSS, Sass en HTML-bestanden. Om de Formatter te gebruiken tijdens het coderen moet je de keyboard short cut `cmd+b` gebruiken.
 
-### Nadelen
-* Beautify kan je geen regels aanpassen
-* Beautify werkt bij een paar code langgages maar.
+**Voordelen**<br>
+* Het is gratis
+* Werkt bij 5 code langgages
+
+**Nadelen** <br>
+* Je geen regels aanpassen
+* Werkt maar bij 5 code langgages.
 
 ### Gekozen Formatter
 Tijdens mijn Assessment ga ik werken met Prettier. Waarom ik hiervoor heb gekozen is heel simpel. Het wordt automatisch aangepast elke keer als je op save klikt. Dus je hoeft niet steeds een short cut in te typen. Daarnaast ondersteund het meer code talen en kan je eigen regels maken wat voornamelijk handig is binnen een team project. Ook werkt het in de les aangeraden.
