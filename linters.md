@@ -15,11 +15,10 @@ Opsomming per linter
 Waarom heb ik deze gekozen
 
 
-
+<br><br>
 
 # Formatters
-Een formateur zorgt ervoor dat de code er netjes uit gaat zien. 
-
+Een formateur zorgt ervoor dat de code er netjes uit gaat zien. Hierdoor zorg je ervoor dat je code er netjes en leesbaar uitziet. Zowel voor jezelf als voor andere mensen waarmee je samen werkt.
 
 ### Prettier
 Prettier zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels die je eventueel ook zelf kan toevoegen. Je kan ervoor kiezen om een keyboard short cut te gebruiken of het in te stellen dat als je de code saved dat het dan automatisch gaat. Het geld niet alleen voor de HTML maar voor veel soorten bestanden. Namelijk ook de JavaScript, JSON, CSS, SCSS en Markdown. En nog een aantal andere maar die gebruik ik dit project niet of ken ik niet. 
@@ -34,22 +33,18 @@ Daarnaast kan je alleen de javascript, JSON, CSS, Sass, en HTML formaten en geen
 
 ### Voordelen
 * Beide Formatters zijn gratis
-* Bij Prettier kan je Formatter regels aanpassen.
-
+* Prettier kan je Formatter regels aanpassen.
+* Prettier heeft 15 code langgages
+* Prettier heeft plug-ins
 
 ### Nadelen
 * Beautify kan je geen regels aanpassen
 * Beautify werkt bij een paar code langgages maar.
 
 ### Gekozen Formatter
-Waarom heb ik deze gekozen
+Tijdens mijn Assessment ga ik werken met Prettier. Waarom ik hiervoor heb gekozen is heel simpel. Het wordt automatisch aangepast elke keer als je op save klikt. Dus je hoeft niet steeds een short cut in te typen. Daarnaast ondersteund het meer code talen en kan je eigen regels maken wat voornamelijk handig is binnen een team project. Ook werkt het in de les aangeraden.
 
-
-
-
-
-
-
+<br><br>
 
 # Clean Code JavaScript concepts
 
