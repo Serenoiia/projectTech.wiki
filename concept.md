@@ -1,26 +1,22 @@
 # Concept
-Tijdens het brainstormen ben ik op 5 verschillende ideeën gekomen voor de Matching app.
+Tijdens het brainstormen voor een concept ben ik op 5 verschillende ideeën gekomen voor de Matching app.
 Dat zijn de volgende ideeën:
 
-_Gekozen idee_ <br>
-**Concert buddies**<br> 
+1. **Concert buddies** - _Gekozen idee_ <br> 
 Voor mensen die houden van concerten en opzoek zijn naar andere mensen die mee willen gaan.
-
-**Game buddies**<br>
+2. **Game buddies**<br>
 Voor mensen die opzoek zijn naar een game buddy of een game groep om met elkaar games te kunnen spelen.
-
-**Samen op vakantie gaan**<br>
+3. **Samen op vakantie gaan**<br>
 Voor mensen die graag op vakantie willen met een groep maar zelf geen mensen kennen of vrienden die mee willen.
-
-**Festival hangout**<br>
+4. **Festival hangout**<br>
 Voor mensen die met meer zielen willen genieten van een festival.
-
-**Walk the doggo's**<br>
+5. **Walk the doggo's**<br>
 Voor mensen die graag met hun hond lopen en andere baasjes en honden willen leren kennen om ze samen uit te laten
 
-<br><br>
-## Concept Research
-Om een beter beeld te krijgen van hoe een matching app werkt ben ik verschillende dating apps gaan downloaden om te kijken hoe het proces van het aanmaken van een profiel verloopt. Want hoe leer je iemand beter kennen dan door een dating app :)
+<br>
+
+# Concept Research
+Om een beter beeld te krijgen van hoe een matching app in elkaar zit ben ik verschillende soort gelijke apps gaan downloaden. Hier ben ik vooral gaan kijken naar hoe het proces van het aanmaken van een profiel verloopt en hoe community apps eruit zien. Want hoe leer je iemand beter kennen dan door een dating app :)
 
 _(Ik ga het niet hebben over alle stappen alleen de stappen die van toepassing zijn)_
 
