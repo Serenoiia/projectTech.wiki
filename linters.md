@@ -21,12 +21,12 @@ Waarom heb ik deze gekozen
 Een formateur zorgt ervoor dat de code er netjes uit gaat zien. Hierdoor zorg je ervoor dat je code er netjes en leesbaar uitziet. Zowel voor jezelf als voor andere mensen waarmee je samen werkt.
 
 ### Prettier
-Prettier zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels die je eventueel ook zelf kan toevoegen. Je kan ervoor kiezen om een keyboard short cut te gebruiken of het in te stellen dat als je de code saved dat het dan automatisch gaat. Het geld niet alleen voor de HTML maar voor veel soorten bestanden. Namelijk ook de JavaScript, JSON, CSS, SCSS en Markdown. En nog een aantal andere maar die gebruik ik dit project niet of ken ik niet. 
+[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode&ssr=false#overview) zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels die je eventueel ook zelf kan toevoegen. Je kan ervoor kiezen om een keyboard short cut te gebruiken of het in te stellen dat als je de code saved dat het dan automatisch gaat. Het geld niet alleen voor de HTML maar voor veel soorten bestanden. Namelijk ook de JavaScript, JSON, CSS, SCSS en Markdown. En nog een aantal andere maar die gebruik ik dit project niet of ken ik niet. 
 
 <img width="1912" alt="prettier" src="https://github.com/Serenoiia/projectTech/assets/118215949/956740de-a517-4eb1-914b-4fa0bfc5cc7a">
 
 ### Beautify
-Net zoals Prettier maak Beautify je code netjes. Alleen hier kan je niet je eigen regels aan toevoegen. 
+Net zoals Prettier maak [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) je code netjes. Alleen hier kan je niet je eigen regels aan toevoegen. 
 Daarnaast kan je alleen de javascript, JSON, CSS, Sass, en HTML formaten en geen andere code talen. Om de Formatter te laten werken moet je de keyboard short cut `cmd+b` gebruiken.
 
 <img width="1912" alt="beautify" src="https://github.com/Serenoiia/projectTech/assets/118215949/80725f4e-d63f-4645-8d62-af9566d39116">
