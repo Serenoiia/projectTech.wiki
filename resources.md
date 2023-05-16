@@ -6,6 +6,7 @@
 4. ESlint: https://www.robinwieruch.de/vscode-eslint/
 5. Clean code Javascript: https://github.com/ryanmcdermott/clean-code-javascript#readme
 6. Music API: https://rapidapi.com/blog/top-free-music-data-apis/
+7. Promises: https://wesbos.com/javascript/12-advanced-flow-control/67-promises
 
 
 
