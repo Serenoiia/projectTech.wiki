@@ -15,7 +15,7 @@ Verschillende uitleggen
 ### Gekozen API
 Waarom ik deze heb gekozen
 
-
+<br><br>
 ## Third party API's 
 De naam zegt het al een beetje. De Third party API's halen data op van een externe database die door andere al zijn gemaakt en je leven een stuk makkelijker maken. Aangezien mijn concept gaat over concerten en ik in mijn feature een lijst met artiesten en band wil gebruiken ben ik opzoek gegaan naar een muziek API. Om dus zelf zo'n hele lijst te maken gaat mij veel werk kosten dus i9k ben opzoek gegaan. Al snel kwam ik de API van Spotify en Genius tegen. Maar nu is de vraag welke ga ik gebruiken en hoe zit het in elkaar?
 
