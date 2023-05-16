@@ -7,6 +7,8 @@
 5. Clean code Javascript: https://github.com/ryanmcdermott/clean-code-javascript#readme
 6. Music API: https://rapidapi.com/blog/top-free-music-data-apis/
 7. Promises: https://wesbos.com/javascript/12-advanced-flow-control/67-promises
+8. Extensions: https://x-team.com/blog/best-vscode-extensions/ 
+9. Auto Rename Tag: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag 
 
 
 
