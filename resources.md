@@ -1,6 +1,10 @@
 # Resources
 
 1. Node EJS https://progressivecoder.com/nodejs-templating-using-express-ejs-with-partials/
+2. progressive enhancement: https://blog.logrocket.com/understanding-progressive-enhancement/
+3. ESlint: https://daveceddia.com/vscode-use-eslintrc/
+4. ESlint: https://www.robinwieruch.de/vscode-eslint/
+5. Clean code Javascript: https://github.com/ryanmcdermott/clean-code-javascript#readme
 
 
 
