@@ -1,8 +1,8 @@
 # Linters
-Wat is het
+Linters helpen je bij het vinden en oplossen van syntaxfouten, bugs en andere problemen in je code. In plaats van urenlang te zoeken naar wat er mis is met je code, zorgt de linter ervoor dat je tijd en stress bespaart. Het analyseert je code en geeft aan waar het probleem plaats vind. Hierdoor kan je een stuk efficiënter werken en sneller de fouten.oplossingen vinden. Met behulp van een linter kun je dus effectiever coderen en je codekwaliteit verbeteren.
 
 ### ESlint
-Hoe werkt het
+ESLint is een tool die je helpt bij het vinden en oplossen van problemen in JavaScript. Het maakt gebruik van een verzameling van rules die allemaal een andere functionaliteit bieden en aangepast kunnen worden. Door deze regels zorgt ESLint ervoor dat de kwaliteit van de code verbeterd en dat er consistent wordt gecodeerd. Het helpt je om fouten te vinden en die te corrigeren. Ook zorgt het als je binnen een team werkt voor een vaste coderingsstijl.
 
 ### Ander
 Hoe werkt het
@@ -12,7 +12,7 @@ Opsomming per linter
 
 
 ### Gekozen Linters
-Waarom heb ik deze gekozen
+aangezien ESLint wordt aangeraden en het mij ook een fijn programma lijkt ga ik deze gebruiken. Alleen ik heb het geïnstalleerd en het proberen te snappen maar er is niet echt iets uitgekomen. Dus momenteel gebruik ik geen Linter. Maar ik gebruik wel Github Codepilot voor mijn code ook al is het geen Linter.
 
 
 <br><br>
