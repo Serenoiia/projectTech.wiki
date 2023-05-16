@@ -18,17 +18,26 @@ ESLint is een tool die je helpt bij het vinden en oplossen van problemen in Java
 * Het kan best complex zijn om het te begrijpen
 
 <br><br>
-<img width="1440" alt="jslint" src="https://github.com/Serenoiia/projectTech/assets/118215949/3758fb02-a304-4cf0-b48f-b9e35246d7c9">
+<img width="1440" alt="jslint" src="https://github.com/Serenoiia/projectTech/assets/118215949/374aa6d9-b057-4b28-b534-79f6f27edc05">
 
 ### JSLint
-Hoe werkt het
+JSLint is het originele JavaScript syntax controlerer. Het controleert je code dus op syntaxisfouten, ongedefinieerde variabelen, dubbele declaraties en andere problemen. Het geef je feedback en suggesties om je te helpen je code te verbeteren. Aangezien het de originele JavaScript syntax controlerer is heeft het een minder actieve ontwikkeling. Daarnaast heeft het ook een Beperkte aanpasbaarheid tegen over andere linters.
 
-### Voordelen en nadelen
-Opsomming per linter
+**Voordelen**<br>
+* Zorgt voor betere Codekwaliteit
+* Het heeft een Foutdetectie
 
+**Nadelen**<br>
+* Het is outdated en heeft een minder actieve ontwikkeling
+* Strikte set regels
+* Je hebt minder opties om regels aan te passen of uit te schakelen 
+* Het heeft een leercurve
+
+
+<br>
 
 ### Gekozen Linters
-Aangezien ESLint wordt aangeraden en het mij ook een fijn programma lijkt ga ik deze gebruiken. Alleen ik heb het geïnstalleerd en het proberen te snappen maar er is niet echt iets uitgekomen. Dus momenteel gebruik ik geen Linter. Maar ik gebruik wel Github Codepilot voor mijn code ook al is het geen Linter.
+Aangezien ESLint wordt aangeraden en het mij ook een fijn programma lijkt ga ik deze gebruiken. Ik heb het geïnstalleerd en geprobeerd om het te begrijpen, maar het is me niet echt gelukt. Op dit moment maak ik dus geen gebruik van een Linter. Maar ik gebruik wel Github Codepilot voor mijn code ook al is het niet echt een Linter. Wel gebruik ik een spelling checker voor mijn code.
 
 
 <br><br>
@@ -65,6 +74,8 @@ Net zoals Prettier zorgt [Beautify](https://marketplace.visualstudio.com/items?i
 * Je geen regels aanpassen
 * Werkt maar bij 5 code langgages.
 * Verlies van controlle van de code
+
+<br>
 
 ### Gekozen Formatter
 Tijdens mijn Assessment ga ik werken met Prettier. Waarom ik hiervoor heb gekozen is heel simpel. Het wordt automatisch aangepast elke keer als je op save klikt. Dus je hoeft niet steeds een short cut in te typen. Daarnaast ondersteund het meer code talen en kan je eigen regels maken wat voornamelijk handig is binnen een team project. Ook werkt het in de les aangeraden.
