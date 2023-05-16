@@ -4,6 +4,16 @@ Linters helpen je bij het vinden en oplossen van syntaxfouten, bugs en andere pr
 ### ESlint
 ESLint is een tool die je helpt bij het vinden en oplossen van problemen in JavaScript. Het maakt gebruik van een verzameling van rules die allemaal een andere functionaliteit bieden en aangepast kunnen worden. Door deze regels zorgt ESLint ervoor dat de kwaliteit van de code verbeterd en dat er consistent wordt gecodeerd. Het helpt je om fouten te vinden en die te corrigeren. Ook zorgt het als je binnen een team werkt voor een vaste coderingsstijl.
 
+**Voordelen**<br>
+* Zorgt voor betere Codekwaliteit
+* Het heeft een Foutdetectie
+* De rules zijn Aanpasbaar
+* Je kan met dezelfde regels samen werken in team projecten
+
+**Nadelen**<br>
+* Het heeft een leercurve
+* Het kan best complex zijn om het te begrijpen
+
 ### JSLint
 Hoe werkt het
 
@@ -32,6 +42,9 @@ Een Formatter zorgt ervoor dat code op een overzichtelijke manier wordt weergege
 * Werkt bij 15 code langgages
 * Je kan via plug-ins regels toevoegen.
 
+**Nadelen** <br>
+* Verlies van controlle van de code
+
 <br><br>
 <img width="1912" alt="beautify" src="https://github.com/Serenoiia/projectTech/assets/118215949/80725f4e-d63f-4645-8d62-af9566d39116">
 
@@ -45,6 +58,7 @@ Net zoals Prettier zorgt [Beautify](https://marketplace.visualstudio.com/items?i
 **Nadelen** <br>
 * Je geen regels aanpassen
 * Werkt maar bij 5 code langgages.
+* Verlies van controlle van de code
 
 ### Gekozen Formatter
 Tijdens mijn Assessment ga ik werken met Prettier. Waarom ik hiervoor heb gekozen is heel simpel. Het wordt automatisch aangepast elke keer als je op save klikt. Dus je hoeft niet steeds een short cut in te typen. Daarnaast ondersteund het meer code talen en kan je eigen regels maken wat voornamelijk handig is binnen een team project. Ook werkt het in de les aangeraden.
