@@ -1,6 +1,9 @@
 # Linters
 Linters helpen je bij het vinden en oplossen van syntaxfouten, bugs en andere problemen in je code. In plaats van urenlang te zoeken naar wat er mis is met je code, zorgt de linter ervoor dat je tijd en stress bespaart. Het analyseert je code en geeft aan waar het probleem plaats vind. Hierdoor kan je een stuk efficiënter werken en sneller de fouten.oplossingen vinden. Met behulp van een linter kun je dus effectiever coderen en je codekwaliteit verbeteren.
 
+<br><br>
+<img width="1440" alt="eslint" src="https://github.com/Serenoiia/projectTech/assets/118215949/1c41c40e-cb8e-48ef-9717-27d350a48dba">
+
 ### ESlint
 ESLint is een tool die je helpt bij het vinden en oplossen van problemen in JavaScript. Het maakt gebruik van een verzameling van rules die allemaal een andere functionaliteit bieden en aangepast kunnen worden. Door deze regels zorgt ESLint ervoor dat de kwaliteit van de code verbeterd en dat er consistent wordt gecodeerd. Het helpt je om fouten te vinden en die te corrigeren. Ook zorgt het als je binnen een team werkt voor een vaste coderingsstijl.
 
@@ -13,6 +16,9 @@ ESLint is een tool die je helpt bij het vinden en oplossen van problemen in Java
 **Nadelen**<br>
 * Het heeft een leercurve
 * Het kan best complex zijn om het te begrijpen
+
+<br><br>
+<img width="1440" alt="jslint" src="https://github.com/Serenoiia/projectTech/assets/118215949/3758fb02-a304-4cf0-b48f-b9e35246d7c9">
 
 ### JSLint
 Hoe werkt het
@@ -31,7 +37,7 @@ Aangezien ESLint wordt aangeraden en het mij ook een fijn programma lijkt ga ik 
 Een Formatter zorgt ervoor dat code op een overzichtelijke manier wordt weergegeven. Hierdoor ziet het er netjes en leesbaar uitziet. Dit helpt jezelf en anderen bij het begrijpen van de code.
 
 <br><br>
-<img width="1912" alt="prettier" src="https://github.com/Serenoiia/projectTech/assets/118215949/956740de-a517-4eb1-914b-4fa0bfc5cc7a">
+<img width="1440" alt="prettier" src="https://github.com/Serenoiia/projectTech/assets/118215949/f102a63b-5f29-4987-8da1-95bf35d11e5a">
 
 ### Prettier
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode&ssr=false#overview) zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels, die je eventueel zelf kunt aanpassen. Je kunt ervoor kiezen om een keyboard short cut te gebruiken of in te stellen dat de code automatisch wordt geformatteerd bij het opslaan. Prettier wordt niet alleen bij HTML gebruikt maar ook bij JavaScript, JSON, CSS, SCSS en Markdown. Er zijn nog andere code languages die Prettier ondersteunt, maar die gebruik ik in dit project niet of ken ik niet.
@@ -46,7 +52,7 @@ Een Formatter zorgt ervoor dat code op een overzichtelijke manier wordt weergege
 * Verlies van controlle van de code
 
 <br><br>
-<img width="1912" alt="beautify" src="https://github.com/Serenoiia/projectTech/assets/118215949/80725f4e-d63f-4645-8d62-af9566d39116">
+<img width="1440" alt="beautify" src="https://github.com/Serenoiia/projectTech/assets/118215949/251e29c5-cc1b-4066-b48f-febc7e51f038">
 
 ### Beautify
 Net zoals Prettier zorgt [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) ervoor dat je code er netjes uitziet. Het verschil is dat je geen eigen regels kunt toevoegen. Daarnaast kan Beautify alleen worden toegepast op JavaScript, JSON, CSS, Sass en HTML-bestanden. Om de Formatter te gebruiken tijdens het coderen moet je de keyboard short cut `cmd+b` gebruiken.
