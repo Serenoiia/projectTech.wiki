@@ -10,6 +10,7 @@
 8. Extensions: https://x-team.com/blog/best-vscode-extensions/ 
 9. Auto Rename Tag: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag 
 10. Instal Prettier: https://www.alphr.com/auto-format-vs-code/#:~:text=One%20of%20the%20best%20Python,Python”%20in%20the%20search%20box.
+11. Prettier plug in: https://prettier.io/docs/en/plugins.html
 
 
 
