@@ -5,6 +5,7 @@
 3. ESlint: https://daveceddia.com/vscode-use-eslintrc/
 4. ESlint: https://www.robinwieruch.de/vscode-eslint/
 5. Clean code Javascript: https://github.com/ryanmcdermott/clean-code-javascript#readme
+6. Music API: https://rapidapi.com/blog/top-free-music-data-apis/
 
 
 
