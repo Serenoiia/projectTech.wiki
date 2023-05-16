@@ -1,4 +1,45 @@
-## Clean Code JavaScript concepts
+# Linters
+Wat is het
+
+### ESlint
+Hoe werkt het
+
+### Ander
+Hoe werkt het
+
+### Voordelen en nadelen
+Opsomming per linter
+
+
+### Gekozen Linters
+Waarom heb ik deze gekozen
+
+
+
+
+# Formatters
+Wat is het
+
+### Prettier
+Hoe werkt het
+
+### Ander
+Hoe werkt het
+
+### Voordelen en nadelen
+Opsomming per formatter
+
+### Gekozen Formatter
+Waarom heb ik deze gekozen
+
+
+
+
+
+
+
+
+# Clean Code JavaScript concepts
 
  ```js
 const yyyymmdstr = moment().format("YYYY/MM/DD");
