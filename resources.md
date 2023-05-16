@@ -11,6 +11,9 @@
 9. Auto Rename Tag: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag 
 10. Instal Prettier: https://www.alphr.com/auto-format-vs-code/#:~:text=One%20of%20the%20best%20Python,Python”%20in%20the%20search%20box.
 11. Prettier plug in: https://prettier.io/docs/en/plugins.html
+12. MDN form: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
+13. EJS tutorial: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
+14. MDN large text area: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea
 
 
 
