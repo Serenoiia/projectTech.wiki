@@ -18,7 +18,7 @@ Waarom heb ik deze gekozen
 <br><br>
 
 # Formatters
-Een formateur zorgt ervoor dat de code er netjes uit gaat zien. Hierdoor zorg je ervoor dat je code er netjes en leesbaar uitziet. Zowel voor jezelf als voor andere mensen waarmee je samen werkt.
+Een Formatter zorgt ervoor dat de code er netjes uit gaat zien. Hierdoor zorg je ervoor dat je code er netjes en leesbaar uitziet. Zowel voor jezelf als voor andere mensen waarmee je samen werkt.
 
 ### Prettier
 [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode&ssr=false#overview) zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels die je eventueel ook zelf kan toevoegen. Je kan ervoor kiezen om een keyboard short cut te gebruiken of het in te stellen dat als je de code saved dat het dan automatisch gaat. Het geld niet alleen voor de HTML maar voor veel soorten bestanden. Namelijk ook de JavaScript, JSON, CSS, SCSS en Markdown. En nog een aantal andere maar die gebruik ik dit project niet of ken ik niet. 
