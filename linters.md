@@ -18,10 +18,10 @@ Waarom heb ik deze gekozen
 
 
 # Formatters
-Wat is het
+Een formateur zorgt ervoor dat de code er netjes uit gaat zien. 
 
 ### Prettier
-Hoe werkt het
+Prettier zorgt ervoor dat je via een consistente manier je code schrijft. Dat doet Prettier door middel van regels die je eventueel ook zelf kan toevoegen. Je kan ervoor kiezen om een keyboard short cut te gebruiken of het in te stellen dat als je de code saved dat het dan automatisch gaat. 
 
 ### Ander
 Hoe werkt het
