@@ -2,13 +2,22 @@
 Met een templating engine kan je dynamische HTML-pagina's kunt maken. Je maakt herbruikbare pagina's die je in een document kan aanroepen. Dit zorgt ervoor dat je niet alles met de hand moet aanpassen als je een kleine aanpassing hebt wat op elke pagina moet gebeuren. Het is een eenvoudige manier om stukken code die wordt hergebruikt centraal te zetten en om te aanpassen.
 
 ### EJS
-Hoe werkt het
+EJS is een templating engine dat JavaScript gebruikt. Door middel van <% %> te gebruiken kan je delen van je code aanroepen. Hierdoor maak je het makkelijker om stukken code in te laden. Het kan zowel aan de server-side als aan de client-side worden gebruikt.
 
+**Voorbeeld**
+```html
+<ul>
+  <% users.forEach(function(user){ %>
+    <%- include('user/show', {user: user}); %>
+  <% }); %>
+</ul>
+```
 
 ### Handlebars
-handlebars is net zoals EJS een templating engine. Alleen deze heeft een andere manier van werken.
-Ze gebruiken hiervoor de `{{ }}` om het te gebruiken. Je kan net zoals in JavaScript een `{{#if}}` en `{{#each}}` toevoegen aan je document. Het kan zowel aan de server-side als aan de client-side worden gebruikt.
+Handlebars is net zoals EJS een templating engine. Alleen deze heeft een andere manier van werken.
+Ze gebruiken hiervoor de `{{ }}` om het te gebruiken. Je kan net zoals in JavaScript een `{{#if}}` en `{{#each}}` toevoegen aan je document. Net zoals bij EJS kan zowel aan de server-side als aan de client-side worden gebruikt.
 
+**Voorbeeld**
 ```html
 <p>{{firstname}} {{lastname}}</p>
 ```
