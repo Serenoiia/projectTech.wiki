@@ -5,8 +5,10 @@ Open Sans', sans-serif;
 
 Wat je dus doet is je maakt een laag van werkende HTML. Daar boven op zet je een laag met css om het mooi te maken. En als laatst voeg je JavaScript toe dat is de functionality laag om een andere ervaring toe te voegen. Je kan namelijk puur met HTML en CSS een menu maken en uitgeklapt laten zien en door daar JavaScript aan toe te voegen zorgt je ervoor dat je het in en uit klapt.
 
-<br>
 Een andere manier waar je Progressive Enhancement voor kan gebruiken zijn een soort foutmeldingen laten zien. Hiermee bedoel ik dat als je browser geen video ondersteund dat er dan een tekst komt te staan met "Your browser does not support the video tag." Of dat als je JavaScript moet gebruiken dat er dan binnen een nascript "You need to enable JavaScript to run this app" staat. 
+
+
+### Voorbeelden
 
 <br><br>
 bron: <br>
