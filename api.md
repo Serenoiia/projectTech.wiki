@@ -1,8 +1,8 @@
 # Web API's 
-API is een afkorting voor _Application Programming Interface_ en het wordt gebruikt om gegevens uit te wisselen. Het zijn open-source interfaces die gebruik maken van browsers, smartphones, tablets en laptops. 
-Hoe het werkt is als volgt:
-* Je stuurt dus een verzoek naar de webserver om het te gebruiken. 
-* De webserver verwerkt het verzoek en stuurt het terug
+Een API oftewel _Application Programming Interface_ wordt gebruikt voor het uitwisselen van gegevens. Het biedt open-source interfacesdie gebruikt kunnen worden op browsers, smartphones, tablets en laptops. Stel dat je bijvoorbeeld het actuele weer wilt tonen. Dan kan je alles helemaal zelf uitvinden en er bloed zweet en tranen in stoppen om het werken te krijgen, of je kunt een bestaande API gebruiken waarin het weer al is geïmplementeerd, waardoor je het alleen maar hoeft te integreren.
+Een APU werkt als volgt:
+* Je stuurt dus een verzoek naar de webserver om de API te gebruiken. 
+* De webserver verwerkt het verzoek en stuurt een reactie terug
 * Het verzoek wordt getoond
 
 ### Api 1
