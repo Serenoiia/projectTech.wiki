@@ -21,6 +21,7 @@
 19. cURL: https://curl.se <br>
 20. Spotify API: https://developer.spotify.com/documentation/web-api/reference/get-multiple-artists 
 21. Spotify Iframe API: https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api
+22. Spotify Api Api :https://www.npmjs.com/package/spotify-web-api-node#usage
 
 
 
