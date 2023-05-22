@@ -59,7 +59,7 @@ Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast 
 
 
 ### Gekozen API
-Mijn plan was om voor de Spotify API te gaan maar toen ik bezig was om het te integreren snapte ik niet hoe het werkte en was het voor mij te complex en onduidelijk om te gebruiken. Na wat hulp gevraagd te hebben werkte het nogsteeds niet. Vanuit daar heb ik de Genius API geprobeerd te integreren en daar liep ik ook vast en was het ook te ingewikkeld en raakte mijn hoop op. Maar nu is het mij gelukt om de [Iframe API](https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api) van Spotify te gebruiken. Het is niet wat ik wou maar het werkt!
+Mijn plan was om voor de Spotify API te gaan maar tijdens het integreren ervan merkte ik dat het te complex en onduidelijk was voor mij om te begrijpen en te gebruiken. Zelfs na wat hulp werkte het nog steeds niet. Daarom besloot ik de Genius API te proberen te integreren, maar ook daar liep ik vast en het bleek te ingewikkeld te zijn. Mijn hoop om een API te kunnen gebruiken was al bijna weg. Gelukkig is het mij gelukt om de [Iframe API](https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api) van Spotify te gebruiken. Hoewel het niet precies is wat ik in gedachten had, werkt het wel en gebruik ik een API!
 
 <hr>
 
