@@ -6,7 +6,7 @@ Een APU werkt als volgt:
 * Het verzoek wordt getoond
 
 
-Ik heb gekeken naar de lijst met web-API's op Mozilla, maar ik kon geen geschikte API vinden die goed zou passen bij mijn feature en concept. Daarom ga ik me richten op het gebruik van Third party API's. Als ik later nog een API tegenkom die ik kan gebruiken, zal ik deze toevoegen. Als ik wat extra tijd over heb, zou ik eventueel een locatie kunnen toevoegen bij mijn feauture.
+Ik heb gekeken naar de lijst met [web-API's op Mozilla](https://developer.mozilla.org/en-US/docs/Web/API), maar ik kon geen geschikte API vinden die goed zou passen bij mijn feature en concept. Daarom ga ik me richten op het gebruik van Third party API's. Als ik later nog een API tegenkom die ik kan gebruiken, zal ik deze toevoegen. Als ik wat extra tijd over heb, zou ik eventueel een locatie kunnen toevoegen bij mijn feauture.
 
 <br><br>
 # Third party API's 
