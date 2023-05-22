@@ -1,5 +1,9 @@
-# Browser API’s 
-Wat is het
+# Web API's 
+API is een afkorting voor _Application Programming Interface_ en het wordt gebruikt om gegevens uit te wisselen. Het zijn open-source interfaces die gebruik maken van browsers, smartphones, tablets en laptops. 
+Hoe het werkt is als volgt:
+* Je stuurt dus een verzoek naar de webserver om het te gebruiken. 
+* De webserver verwerkt het verzoek en stuurt het terug
+* Het verzoek wordt getoond
 
 ### Api 1
 Hoe werkt het 
