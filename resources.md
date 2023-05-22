@@ -24,6 +24,7 @@
 22. Spotify Api Api :https://www.npmjs.com/package/spotify-web-api-node#usage
 23. Wat is een Web API: https://kinsta.com/nl/blog/rest-api-vs-web-api/
 24. Web API: https://developer.mozilla.org/en-US/docs/Web/API
+25. Markdown: https://www.markdownguide.org/extended-syntax/
 
 
 
