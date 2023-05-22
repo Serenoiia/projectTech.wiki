@@ -16,6 +16,10 @@
 14. MDN large text area: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea
 15. Templating engines: https://expressjs.com/en/resources/template-engines.html
 16. Progressive enhancement: https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/
+17. 4 primaire functies van genius API: https://rapidapi.com/blog/top-free-music-data-apis/ <br>
+18. Client Credentials Flow: https://developer.spotify.com/documentation/web-api/tutorials/client-credentials-flow <br>
+19. cURL: https://curl.se <br>
+20. Spotify API: https://developer.spotify.com/documentation/web-api/reference/get-multiple-artists 
 
 
 
