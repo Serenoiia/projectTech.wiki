@@ -9,10 +9,12 @@ https://xd.adobe.com/view/b8fa982b-334a-4c17-b002-4e5db376f573-eda9/
 ![Hi-fi wireframes](https://user-images.githubusercontent.com/118215949/236699943-b76dc55b-edff-4dd1-9fe7-2a48bf588d11.png)
 
 
-# Hi-fi Wireframes Final<br>
-Na dat ik wat feedback heb gehad heb ik besloten om van de verschillende sections toch wel pagina's te maken zodat het voor mezelf ook wat makkelijker wordt. Daarnaast heb ik nog kleine aanpassingen gemaakt in het design en de flow om het beter te maken.
+# Final Wireframes<br>
+Na het ontvangen van feedbackheb ik besloten om van de sections pagina's te maken. Dit maakt het voor mijzelf ook wat makkelijker en zorgt ervoor dat ik voldoende pagina's heb. aarnaast heb ik geprobeerd om een van de Spotify/Genius API's werkend te krijgen maar helaas is dat me niet gelukt.  Hierdoor gaat mijn idee van de zoekfunctie niet meer werken. Om dit op te lossen, heb ik mijn ontwerpen aangepast, zodat je alleen een aantal artiesten ziet waaruit je kan kiezen zodat het idee wel nog blijft. Ik heb ook een profiel pagina toegevoegd waar de data wordt weergegeven. Gelukkig is het me wel gelukt om de Spotify iFrame API te gebruiken, en ik heb deze op de profielpagina verwerkt.
+
 https://xd.adobe.com/view/31552a6f-4e16-4021-a630-8f3f5a891b83-6406/
-![Hi-fi wireframes –final](https://github.com/Serenoiia/projectTech/assets/118215949/df0eebb0-53f0-40a5-b5b2-3f26cb252b11)
+![Final wireframes –final](https://github.com/Serenoiia/projectTech/assets/118215949/b7ee1b8d-5a3d-49e4-8311-09ff88ca73f0)
+
 
 
 <hr>
