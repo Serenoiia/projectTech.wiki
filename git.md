@@ -8,13 +8,11 @@ Altijd als ik heb gewerkt aan mijn code en dat deel klaar is comit ik het dezelf
 - Week 1 changes
 - Wireframe CSS & HTML changes
 
-### CLI
+### CLI terminal & GitHub desktop
 Tijdens mijn stage heb ik gewerkt met Github desktop maar snapte ik niks van de terminal. De developers deden wel van alles in de terminal maar ik wist niet wat. Dus om de Terminal beter te begrijpen ben ik de eerste 2 weken daarin gaan werken voordat ik terug ga naar Github Desktop. De commands die ik heb leren te gebruiken zijn als volgt:
 
 ```
 Git status
-```
-```
 Git add (link file)
 Git add * (all files)
 Git commit
@@ -22,7 +20,7 @@ ecs :q!
 Git push
 ```
 
-
+Toen ik wou switchen van Terminal naar Github desktop liep ik tegen een paar dingen aan. Hoewel ik ingelogd was op mijn Github account voor school zat ik op een bijzondere wijze nog in de branche van mijn werk. Hoe mij dat is gelukt blijft een raadsel maar uiteindelijk heeft Robbert mij geholpen om het op te lossen. 
 
 **Commands die ik nu gebruik:**
 Om mijn map te openen op mijn desktop
