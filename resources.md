@@ -22,7 +22,8 @@
 20. Spotify API: https://developer.spotify.com/documentation/web-api/reference/get-multiple-artists 
 21. Spotify Iframe API: https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api
 22. Spotify Api Api :https://www.npmjs.com/package/spotify-web-api-node#usage
-23. web API: https://kinsta.com/nl/blog/rest-api-vs-web-api/
+23. Wat is een Web API: https://kinsta.com/nl/blog/rest-api-vs-web-api/
+24. Web API: https://developer.mozilla.org/en-US/docs/Web/API
 
 
 
