@@ -64,14 +64,7 @@ Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast 
 
 
 ### Gekozen API
-Op dit moment denk ik dat ik toch voor de Spotify API ga. Voor beide API's heb ik toch een account nodig en moet het een app worden dus in dat geval verschilt het niet heel veel. Maar naar mijn mening is de Genius API meer voor muziek lyrics. Wat ook bijdraagt aan mijn keuze is dat er op YouTube zogoed als geen Genius API videos te vinden zijn maar wel genoeg van Spotify. Het nadeel is wel dat ik maar maximaal 50 artiesten kan gebruiken maar dan kan ik wel laten zien dat het werkt.
-
-
-**Bronnen:**<br>
-4 primaire functies van genius API: https://rapidapi.com/blog/top-free-music-data-apis/ <br>
-Client Credentials Flow: https://developer.spotify.com/documentation/web-api/tutorials/client-credentials-flow <br>
-cURL: https://curl.se <br>
-Artists: https://developer.spotify.com/documentation/web-api/reference/get-multiple-artists 
+Mijn plan was om voor de Spotify API te gaan maar toen ik bezig was om het te integreren snapte ik niet hoe het werkte en was het voor mij te complex en onduidelijk om te gebruiken. Na wat hulp gevraagd te hebben werkte het nogsteeds niet. Vanuit daar heb ik de Genius API geprobeerd te integreren en daar liep ik ook vast en was het ook te ingewikkeld en raakte mijn hoop op. Maar nu is het mij gelukt om de [Iframe API](https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api) van Spotify te gebruiken. Het is niet wat ik wou maar het werkt!
 
 <hr>
 
