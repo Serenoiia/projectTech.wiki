@@ -27,8 +27,25 @@
 25. Markdown: https://www.markdownguide.org/extended-syntax/
 
 
-
-
+Artist / band images:
+* Sleep token: https://genius.com/artists/Sleep-token
+* PVRIS: https://genius.com/artists/Pvris
+* Arctic monkeys: https://genius.com/artists/Arctic-monkeys
+* Kovacs: https://genius.com/artists/Kovacs
+* Melanie Martinez: https://genius.com/artists/Melanie-martinez
+* Bring me the horizon: https://genius.com/artists/Bring-me-the-horizon
+* Doja Cat: https://genius.com/artists/Doja-cat
+* Grandson: https://genius.com/artists/Grandson
+* Ashnikko: https://genius.com/artists/Ashnikko
+* Inhaler: https://genius.com/artists/Inhaler
+* NF: https://genius.com/artists/Nf
+* Nothing but thieves: https://genius.com/artists/Nothing-but-thieves
+* Cassyette: https://genius.com/artists/Cassyette
+* Chase Atlantic: https://genius.com/artists/Chase-atlantic
+* Palaye Royale: https://genius.com/artists/Palaye-royale
+* Polyphia: https://genius.com/artists/Polyphia
+* Maneskin: https://genius.com/artists/Maneskin
+* Bad omens: https://genius.com/artists/Bad-omens
 
 <hr>
 This page can be used to cite the sources you used when writing this wiki.
