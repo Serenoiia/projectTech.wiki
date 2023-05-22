@@ -15,6 +15,7 @@
 13. EJS tutorial: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
 14. MDN large text area: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea
 15. Templating engines: https://expressjs.com/en/resources/template-engines.html
+16. Progressive enhancement: https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/
 
 
 
