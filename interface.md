@@ -1,7 +1,8 @@
 ![Concert buddies banner](https://github.com/Serenoiia/projectTech/assets/118215949/fb87289d-5143-472e-ab37-a1d01fe168a7)
 
 # Napkin Wireframes<br>
-Hier moet ik ze nog in zetten whoops
+Mijn eerste idee is dat je door een aantal stappen heen loopt om je profiel aan te maken. Aangezien het gaat om concerten leek het mij een goed idee om als optie te hebben dat je uit bands en artiesten te kunnen kiezen. Maak ik het mezelf te moeilijk, waarschijnlijk wel Marja er is maar 1 manier op achter te komen :)
+![Napkin wireframes](https://github.com/Serenoiia/projectTech/assets/118215949/d939f4f9-e1f2-41b2-a8c6-4016c611fdeb)
 
 
 # Hi-fi Wireframes v1<br>
