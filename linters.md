@@ -83,19 +83,102 @@ Tijdens mijn Assessment ga ik werken met Prettier. Waarom ik hiervoor heb gekoze
 <br><br>
 
 # Clean Code JavaScript concepts
+Na de read me gelezen te hebben van [ryanmcdermott](https://github.com/ryanmcdermott/clean-code-javascript#comments) ga ik proberen om een aantal clean code concepts te verwerken binnen mijn code.
 
+### Use meaningful and pronounceable variable names
+Ik vind dit een belangrijk onderdeel van het code schrijven aangezien jij en anderen wel moeten snappen wat er staan. Als je voor een code maakt om de huidige datum aan te gaven noem je niet je variable "Banana" maar eerder "currentdate". Je wil laten weten waar het om gaat. Hierdoor voorkom je verwarring en weet je wat er staat en wat het doet.
+
+Fout
  ```js
-const yyyymmdstr = moment().format("YYYY/MM/DD");
+const banana = moment().format("YYYY/MM/DD");
  ``` 
-1. Use meaningful and pronounceable variable names <br>
-2. Don't add unneeded context <br>
-3. Function names should say what they do<br>
-4. Don't use flags as function parameters<br>
-5. Error Handling
-6. Use consistent capitalization
-7. Comments
+Goed
+ ```js
+const currentDate = moment().format("YYYY/MM/DD");
+ ``` 
 
-Bron: https://github.com/ryanmcdermott/clean-code-javascript
+
+### Don't add unneeded context 
+Als je een object maakt is het niet nodig om de eigenschappen te laten beginnen met de naam van het object Dat zorgt alleen maar voor onduidelijkheid en maakt het minder leesbaar.
+
+Fout
+```js
+const Hairdye = {
+  hairdyebrand: "Manic panic",
+  hairdyeColor: "Red",
+};
+```
+
+Goed
+```js
+const Hairdye = {
+  brand: "Manic panic",
+  Color: "Red",
+};
+```
+
+### Use consistent capitalization
+Als je code schrijft is het belangrijk dat je een consistente benam geding behoudt. Hierdoor raak je niet verward aangezien alles via een manier is geschreven. En het maakt de code een stuk netter.
+
+Fout
+```js
+const songs = ["Take me back to eden", "Dublin in ecstasy", "Arabella"];
+const ARTISTS = ["Sleep Token", "Inhaler", "Arctic Monkeys"];
+```
+
+Goed
+```js
+const songs = ["Take me back to eden", "Dublin in ecstasy", "Arabella"];
+const artists = ["Sleep Token", "Inhaler", "Arctic Monkeys"];
+```
+
+### Use default parameters instead of short circuiting or conditional
+Dit zorgt ervoor dat je code er een stuk netter uitziet. Inplaats van een extra const toevoegen met de default info doe je het gelijk achter de functie.
+
+Fout
+```js
+function createMicrobrewery(name) {
+  const breweryName = name || "Hipster Brew Co.";
+  // ...
+}
+```
+
+Goed
+```js
+function createMicrobrewery(name = "Hipster Brew Co.") {
+  // ...
+}
+```
+
+### Only comment things that have business logic complexity.
+Ik weet vanmezelf dat ik bij Front-end 1 heel veel heb comments heb geplaatst op plekken waar het niet nodig is. Daarom ga ik dit project mezelf aanleren om het alleen te doen bij ingewikkeldere stuken code. Zelf vind ik het fijn om in de css comments te zetten bij nieuwe code die ik gebruik voor een bepaalde pagina zodat ik het makkelijk terug kan vinden.
+
+Fout
+```css
+
+/* Main headings for every page  */
+h1{
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+```
+
+Goed
+```css
+/* Start code for profile picture page */
+#profilePicture form label{
+    background-color: var(--light);
+    height: 80vw;
+    width: 80vw;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 5px;;
+    object-fit: cover;
+}
+```
+
 <hr>
 
 # Linters
