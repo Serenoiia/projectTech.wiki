@@ -1,3 +1,5 @@
+![Concert buddies banner](https://github.com/Serenoiia/projectTech/assets/118215949/fb87289d-5143-472e-ab37-a1d01fe168a7)
+
 # Napkin Wireframes<br>
 Hier moet ik ze nog in zetten whoops
 
