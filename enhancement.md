@@ -6,29 +6,25 @@ Hoe het in elkaar zit is dat je begint met de plain HTML. Daarbovenop voeg je CS
 
 Een andere toepassing van Progressive Enhancement is voor het tonen van errors/foutmeldingen. Bijvoorbeeld als een browser geen video ondersteunt dat er dan een tekst verschijnen met de melding "Your browser does not support the video tag". Of als JavaScript vereist is dat er dan een bericht wordt weergegeven van "You need to enable JavaScript to run this app". 
 
-### Voorbeelden
-Site 1 & 2
+<br>
 
-Zonder css
-
-Site 1 & 2
-Zonder javascript
-
-
-### Mijn toepassing
+### Image preview
 Ik ben van plan om Progressive Enhancement te gebruiken bij het uploaden van een image.
-Doormiddel van CSS en Javascript wil ik een preview geven van elke foto je upload. Hierdoor weet en ziet de gebruiker welke foto die heeft geüpload en of die verandert moet worden. Als je namelijk niet ziet wat je upload weet je ook niet of het is gelukt
+Doormiddel van CSS en Javascript wil ik een preview geven van de foto die je upload. Door deze functie ziet de gebruiker welke foto die heeft geüpload en of die aangepast moet worden. Het kan heel storend zijn als je niet ziet wat je upload. Je weet namelijk niet of het wel is gelukt. 
+
+**Met CSS & Javascript**
+
+![Met css   javaScript](https://github.com/Serenoiia/projectTech/assets/118215949/87b4ef4f-bc2b-4785-a107-2d6e1a91b03b)
+
+**Zonder CSS**
+
+![Zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/4cc447ce-d86a-4617-b4b3-55fa7b28bae6)
+
+**Zonder JavaScript**
+
+![Zonder javascript](https://github.com/Serenoiia/projectTech/assets/118215949/461ae7f1-36e7-4e37-80e5-17970b20d4dc)
 
 
-
-<br><br>
-bron: <br>
-https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement <br>
-https://blog.logrocket.com/understanding-progressive-enhancement/
-
-<hr>
-
-Explain in your own words what a progressive enhancement is. Then document the research you did on your progressive enhancement feature. 
-
-* What examples did you find? 
-* Did you make any sketches of your progressive enhancement idea?
+### Input fields
+En ik heb het toegepast bij een formulier. In de les kwam Mark Bakker met de opmerking dat je om je input velden een form kan zetten en een border en omheen kan krijgen als de css niet werkt. Dus ik ging op zoek naar hoe het werkt en heb dat toegepast bij mijn formulieren.
+![Form fields without css](https://github.com/Serenoiia/projectTech/assets/118215949/854cc0d9-54e1-4d42-8efa-9804b9955cc2)
