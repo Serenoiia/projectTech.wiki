@@ -51,6 +51,11 @@ Web APIs | MDN. (2023, 20 februari). https://developer.mozilla.org/en-US/docs/We
 25. Markdown: <br>
 Extended Syntax | Markdown Guide. (z.d.). https://www.markdownguide.org/extended-syntax/
 26. EJS language support - Visual Studio Marketplace. (z.d.). https://marketplace.visualstudio.com/items?itemName=DigitalBrainstem.javascript-ejs-support
+27. Progressive enhancement <br>
+Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2023, 21 februari). https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+28. Fieldset<br>
+: The Field Set element - HTML: HyperText Markup Language | MDN. (2023, 13 april). https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
+
 
 
 Artist / band images:
