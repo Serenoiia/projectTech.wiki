@@ -60,13 +60,3 @@ Om data van een artiest te krijgen gebruik je hier de `GET /artists/:id`. Naast 
 
 ### Gekozen API
 Mijn plan was om voor de Spotify API te gaan maar tijdens het integreren ervan merkte ik dat het te complex en onduidelijk was voor mij om te begrijpen en te gebruiken. Zelfs na wat hulp werkte het nog steeds niet. Daarom besloot ik de Genius API te proberen te integreren, maar ook daar liep ik vast en het bleek te ingewikkeld te zijn. Mijn hoop om een API te kunnen gebruiken was al bijna weg. Gelukkig is het mij gelukt om de [Iframe API](https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api) van Spotify te gebruiken. Hoewel het niet precies is wat ik in gedachten had, werkt het wel en gebruik ik een API!
-
-<hr>
-
-Write about what client or third party you researched and why you used specific API's for your feature.
-
-* What web API's did you find that could be implemented in your project?
-* What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
-* Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-* How does the web API work?
-* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
