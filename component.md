@@ -73,14 +73,20 @@ Wat is hier zeg is het volgende. Ik selecteer de li want daar staat de data in v
   });
 ```
 
+<br>
+
 # ES6 functies
 * Arrow functions
 * Const & let
 * Template literals
 
+<br>
+
 
 # CSS Enhancement
 De CSS Enhancement heb ik gebruikt om de UX van de site te verbeteren. Hierdoor is het voor de gebruiker een stuk prettiger om mijn feature te gebruiken. Daarnaast heb ik er ook voor gezorgd dat de opmaak ook aantrekkelijk wordt voor de doelgroep. Dir heb ik gedaan doormiddel van het gebruik van kleuren, lettertypes, paddings, uitlijning en transitions.
+
+<br>
 
 # Browser ondersteuning
 Ik heb mijn Feature in de volgende Browser getest:
@@ -89,13 +95,3 @@ Ik heb mijn Feature in de volgende Browser getest:
 * Firefox  - Bijna functies werken ( de date input heeft kuren)
 * Edge  - Alle functies werken
 * Opera - Alle functies werken
-
-<hr>
-
-Explain how your client-side progressive enhancement works. 
-
-* What client-side JavaScript are you using? Explain your code.
-* What features of ES6 are you using? 
-* What did you enhance with CSS?
-* What is the fallback when JavaScript is not being used?
-* How is browser support? Does the feature work in all browsers?
