@@ -57,8 +57,9 @@ Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related term
 : The Field Set element - HTML: HyperText Markup Language | MDN. (2023, 13 april). https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
 
 
+<br>
 
-Artist / band images:
+**Artist / band images:**
 * Sleep Token. (z.d.). Genius. https://genius.com/artists/Sleep-token
 * PVRIS. (z.d.). Genius. https://genius.com/artists/Pvris
 * Arctic Monkeys. (z.d.). Genius. https://genius.com/artists/Arctic-monkeys
