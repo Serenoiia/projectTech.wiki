@@ -58,9 +58,3 @@ Deze etentje gebruik ik nu nog niet echt maar tijdens het team gedeelte lijkt de
 ### Code spell checker
 Van mezelf weet ik dat in ontzettend goed kan typen met allemaal fouten dus deze extensie maakt mijn leven een stuk makkelijker. 
 Nu hoef ik niet meer bang te zijn dat ik woorden verkeerd aan het typen ben of grote spelfouten maak.
-
-<br><br>
-
-**Bronnen:** <br>
-Extensions: https://x-team.com/blog/best-vscode-extensions/  <br>
-Auto Rename Tag: https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag <br>
