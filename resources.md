@@ -55,6 +55,8 @@ Extended Syntax | Markdown Guide. (z.d.). https://www.markdownguide.org/extended
 Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2023, 21 februari). https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 28. Fieldset<br>
 : The Field Set element - HTML: HyperText Markup Language | MDN. (2023, 13 april). https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
+29. Template Literals: <br>
+Template literals (Template strings) - JavaScript | MDN. (2023, 16 mei). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
 
 
 <br>
