@@ -12,11 +12,8 @@ Tijdens het maken van mijn profiel aanmaken moodboard kwam ik designs tegen van 
 Om inspiratie te krijgen hoe mijn wireframes eruit komen te zien heb ik nog een moodboard gemaakt zodat ik weet welke kant ik op kan gaan qua design.<br><br>
 ![Moodboard - Look   feel](https://user-images.githubusercontent.com/118215949/236683204-40914738-75b6-4658-af7f-b90753ec7a00.jpg)
 
-<hr>
-# Design
 
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
+## Style sheet
+Voor mijn Feature heb ik een logo ontworpen, kleuren uitgezocht, een lettertype gekozen en de input fields ontworpen met inspiratie van de moodboards hierboven.
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/mood-board
-* http://styletil.es
+![Style sheet](https://github.com/Serenoiia/projectTech/assets/118215949/5a831d52-62ed-4581-bf8a-86793506aa73)
