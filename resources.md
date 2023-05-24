@@ -50,6 +50,7 @@ Ravoof, S. (2023). Rest API vs Web API: Alles wat je moet weten. Kinsta®. https
 Web APIs | MDN. (2023, 20 februari). https://developer.mozilla.org/en-US/docs/Web/API
 25. Markdown: <br>
 Extended Syntax | Markdown Guide. (z.d.). https://www.markdownguide.org/extended-syntax/
+26. EJS language support - Visual Studio Marketplace. (z.d.). https://marketplace.visualstudio.com/items?itemName=DigitalBrainstem.javascript-ejs-support
 
 
 Artist / band images:
