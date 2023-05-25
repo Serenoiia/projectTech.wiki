@@ -4,3 +4,11 @@ Hii hii, <br>
 Welkom bij mijn Wiki van Concert buddies!  🎶<br>
 Hier heb ik mijn onderzoek van het individuele assignment gedocumenteerd.<br>
 Neem gerust een kijkje
+
+<br>
+
+### _Meta data_
+* Klas 203 
+* Vak : Project tech
+* Naam: Jeannet Welboren
+* Studentnummer: 500874813
