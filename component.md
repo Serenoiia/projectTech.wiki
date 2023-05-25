@@ -4,17 +4,17 @@ Wat ik hier heb gedaan is ervoor gezorgd dat mijn Image previewer het blijft doe
 ### Met CSS & Javascript
 Zoals je ziet krijgt de gebruiker de foto te zien. Daarnaast hoeft de foto niet vierkant te zijn. Ik heb ervoor gezorgd dat er een `object-fit: cover;` op zit zodat het goed schaalt. 
 
-![Met css en javaScript](https://github.com/Serenoiia/projectTech/assets/118215949/87b4ef4f-bc2b-4785-a107-2d6e1a91b03b)
+![Met css en javaScript](https://github.com/Serenoiia/projectTech/assets/118215949/96e8e943-489d-45c6-b34f-cb4e807dc294)
 
 ### Zonder CSS
-Zonder css krijg je de upload button te zien zodat de gebruiker nogsteeds zijn foot kan uploaden. Ook ziet de gebruiker de preview er nog staan alleen wordt die heel groot maar het werkt.
+Zonder css krijg je de upload button te zien zodat de gebruiker nogsteeds zijn foto kan uploaden. Ook ziet de gebruiker de preview er nog. Hiervoor moest ik wel in de HTML de img een width geven om ervoor te zorgen dat de afbeelding niet het hele scherm overnam en de button verbergt. Het gaat anders te koste van de UX.
 
-![Zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/4cc447ce-d86a-4617-b4b3-55fa7b28bae6)
+![Zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/a5a06f17-a471-406e-b237-a4b38ffef217)
 
 ### Zonder JavaScript
 Zonder JavaScript werkt het uploaden van een foto nog steeds alleen ziet de gebruiker nu niet welke foto hij heeft geüpload.
 
-![Zonder javascript](https://github.com/Serenoiia/projectTech/assets/118215949/461ae7f1-36e7-4e37-80e5-17970b20d4dc)
+![Zonder javascript](https://github.com/Serenoiia/projectTech/assets/118215949/3415cb3b-9983-412e-89af-03001a5a1fdd)
 
 ### Gebruikte JavaScript
 Wat ik hier eigenlijk zeg is dat als de waarde van het bestandsinput veranderd dat de huidige img die er staat verandert moet worden naar de image die net is geüpload. Het begint natuurlijk leeg maar zodra er een foto wordt geüpload verandert de waarde en toont het de geüploade foto. Het change element zorgt ervoor dat de code wordt gactiveerd als er iets wordt verandert oftewel er wordt een image geüpload.
