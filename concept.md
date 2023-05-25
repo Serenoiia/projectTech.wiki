@@ -15,7 +15,7 @@ Voor mensen die graag met hun hond lopen en andere baasjes en honden willen lere
 
 <br>
 
-# Concept Research
+## Concept Research
 Om een beter beeld te krijgen van hoe een matching app in elkaar zit ben ik verschillende soort gelijke apps gaan downloaden. Hier ben ik vooral gaan kijken naar hoe het proces van het aanmaken van een profiel verloopt en hoe community apps eruit zien. Want hoe leer je iemand beter kennen dan door een dating app :)
 
 _(Ik ga het niet hebben over alle stappen alleen de stappen die van toepassing zijn)_
