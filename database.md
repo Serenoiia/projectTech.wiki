@@ -1,6 +1,45 @@
 # Database Structure
 
-Huidige solution
+### Huidige solution
+
+```js
+app.post('/profile',(req, res) => {
+  res.render('profile.ejs');
+
+  const profileData = {
+    age: "22",
+    username: "Serenoiia",
+    bio: "Hii, I’m looking for people who want to go to sleep token with me",
+  };
+
+  res.render('profile', { profileData: profileData });
+})
+```
+
+```js
+const artists = [
+  {id:1, name: 'Sleep token', image: '/static/sleeptoken.jpg'},
+  {id:2, name: 'PVRIS', image: '/static/pvris.jpg'},
+  {id:3, name: 'Arctic monkeys', image: '/static/arcticmonkeys.jpg'},
+  {id:4, name: 'Kovacs', image: '/static/kovacs.jpg'},
+  {id:5, name: 'Melanie Martinez', image: '/static/melaniemartinez.jpg'},
+  {id:6, name: 'Bring me the horizon', image: '/static/bmth.jpg'},
+  {id:7, name: 'Doja Cat', image: '/static/dojacat.jpg'},
+  {id:8, name: 'Grandson', image: '/static/grandson.jpg'},
+  {id:9, name: 'Ashnikko', image: '/static/ashnikko.jpg'},
+  {id:10, name: 'Inhaler', image: '/static/inhaler.jpg'},
+  {id:11, name: 'NF', image: '/static/nf.jpg'},
+  {id:12, name: 'Nothing but thieves', image: '/static/nbt.jpg'},
+  {id:13, name: 'Cassyette', image: '/static/cassyette.jpg'},
+  {id:14, name: 'Chase Atlantic', image: '/static/chaseatlantic.jpg'},
+  {id:15, name: 'Palaye Royale', image: '/static/palayeroyale.jpg'},
+  {id:16, name: 'Polyphia', image: '/static/polyphia.jpg'},
+  {id:17, name: 'Maneskin', image: '/static/maneskin.jpg'},
+  {id:18, name: 'Bad omens', image: '/static/badomens.jpg'},
+];
+```
+
+
 
 Na project tech zetten wat de echte is.
 
