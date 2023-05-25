@@ -2,6 +2,8 @@
 
 ### Huidige solution
 
+
+**Dummy data voor je profiel**
 ```js
 app.post('/profile',(req, res) => {
   res.render('profile.ejs');
@@ -15,7 +17,21 @@ app.post('/profile',(req, res) => {
   res.render('profile', { profileData: profileData });
 })
 ```
+```html
+    <section>
+      <h1> <%= profileData.username %> </h1>
+      <p> Welcome </p>
+    </section>
 
+    <section>
+      <img src="static/default-picture.jpg" />
+      <P> <%= profileData.age %> years </P>
+      <P> <%= profileData.bio %></P>
+    </section>
+```
+
+
+**Lijst met de data van de artists & bands**
 ```js
 const artists = [
   {id:1, name: 'Sleep token', image: '/static/sleeptoken.jpg'},
@@ -38,7 +54,16 @@ const artists = [
   {id:18, name: 'Bad omens', image: '/static/badomens.jpg'},
 ];
 ```
-
+```html
+        <ul>
+          <% items.forEach(item => { %>
+            <li>
+              <img src="<%= item.image %>" alt="<%= item.name %>">
+              <p><%= item.name %></p>
+            </li>
+          <% }); %>
+        </ul>
+```
 
 
 Na project tech zetten wat de echte is.
