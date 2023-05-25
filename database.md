@@ -21,7 +21,7 @@ app.post('/profile',(req, res) => {
     </section>
 
     <section>
-      <img src="static/default-picture.jpg" />
+      <img src="<%= profileData.image %>"/>
       <P> <%= profileData.age %> years </P>
       <P> <%= profileData.bio %></P>
     </section>
