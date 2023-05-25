@@ -79,9 +79,8 @@ Hoe ik het inlaad in de HTML
         </ul>
 ```
 
-# Database Structure - Oplossing
-tekst
 
+_Wordt vervolgt :)_
 
 <hr>
 
