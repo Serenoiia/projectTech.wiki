@@ -26,7 +26,8 @@ _Wordt vervolgt_
 <br>
 
 ## Routes
-Aanvullen :)
+Aangezien mijn Feature van het profiel pagina aanmaken uit meerder pagina's bestaat heb ik daarvoor bijpassende routes bedacht.
+Je vult namelijk eerst de basis gegevens in voor je nieuwe profiel. Vervolgens post je het formulier en selecteer je de artist en bands waar je naar luistert. Daarna kan je een profiel foto uploaden. Dit formulier wordt weer gepost en dan krijg je de pagina waar je een about me kan schrijven. En als laatst post je al deze data naar de profiel pagina. Hier staat voor nu nog fake data in aangezien ik mijn Database nog moet fixen. Als je naar een link gaat die niet bestaat ga je naar de 404. Deze pagina moet ik alleen nog opmaken :)
 ```js
 // Make new profile page
 app.get('/new-profile',(req, res) => {
