@@ -79,6 +79,7 @@ Wat is hier zeg is het volgende. Ik selecteer de li want daar staat de data in v
 * Arrow functions
 * Const & let
 * Template literals
+* High order functions - forEach
 
 <br>
 
