@@ -1,5 +1,12 @@
 # Database Structure
 
+Huidige solution
+
+Na project tech zetten wat de echte is.
+
+
+<hr>
+
 Write about you modelled your database.
 
 * What data types are you using based on your input fields?
