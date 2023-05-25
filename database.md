@@ -1,7 +1,4 @@
-# Database Structure
-
-### Huidige solution
-
+# Database Structure - Huidige oplossing
 
 **Dummy data voor je profiel**
 ```js
@@ -65,8 +62,8 @@ const artists = [
         </ul>
 ```
 
-
-Na project tech zetten wat de echte is.
+# Database Structure - Oplossing
+tekst
 
 
 <hr>
