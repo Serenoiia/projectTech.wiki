@@ -13,6 +13,8 @@ EJS is een templating engine dat JavaScript gebruikt. Door middel van <% %> te g
 </ul>
 ```
 
+<br>
+
 ## Handlebars
 Handlebars is net zoals EJS een templating engine. Alleen deze heeft een andere manier van werken.
 Ze gebruiken hiervoor de `{{ }}` om het te gebruiken. Je kan net zoals in JavaScript een `{{#if}}` en `{{#each}}` toevoegen aan je document. Net zoals bij EJS kan zowel aan de server-side als aan de client-side worden gebruikt.
