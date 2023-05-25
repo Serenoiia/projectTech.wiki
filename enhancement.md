@@ -8,6 +8,6 @@ Een andere toepassing van Progressive Enhancement is voor het tonen van errors/f
 
 <br>
 
-### Mijn progressive enhancement
+## Mijn progressive enhancement
 En ik heb het toegepast bij een formulier. In de les kwam Mark Bakker met de opmerking dat je om je input velden een form kan zetten en een border en omheen kan krijgen als de css niet werkt. Dus ik ging op zoek naar hoe het werkt en heb dat toegepast bij mijn formulieren.
 ![Form fields without css](https://github.com/Serenoiia/projectTech/assets/118215949/854cc0d9-54e1-4d42-8efa-9804b9955cc2)
