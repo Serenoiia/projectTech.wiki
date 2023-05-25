@@ -1,7 +1,8 @@
 # Datamodel
 Tijdens de Back-end les heeft Ivo mij heel erg opweg geholpen met hoe mijn database eruit zou kunnen zien en de werking ervan. Persoonlijk vind ik het nog heel erg lastig maar ik hoop na dit weekend mijn database aan de praat te krijgen.
 
-AFBEELDING VAN DE STRUCTURE DIE IVO HEEFT GEMAAKT IN DE LES OMZETTEN
+![client : server flow](https://github.com/Serenoiia/projectTech/assets/118215949/446329af-bc7e-4cb5-8bcc-1c90632de24d)
+
 
 
 
