@@ -1,6 +1,17 @@
-# Database Structure - Huidige oplossing
+# Datamodel
+Tijdens de Back-end les heeft Ivo mij heel erg opweg geholpen met hoe mijn database eruit zou kunnen zien en de werking ervan. Persoonlijk vind ik het nog heel erg lastig maar ik hoop na dit weekend mijn database aan de praat te krijgen.
+AFBEELDING VAN DE STRUCTURE DIE IVO HEEFT GEMAAKT IN DE LES
 
-**Dummy data voor je profiel**
+
+
+
+# Database Structure - Huidige oplossing
+Aangezien de deadline van Project tech eerder is dan die van Back-end heb ik nog niet mijn data base gedeelte klaar. Maar ik heb wel een tijdelijke oplossing met dummy data en data die nog in mijn server.js staan. 
+
+
+### Dummy data voor je profiel
+Wat ik hier heb gedaan is data opgeslagen om te laten zien op je profiel pagina.
+Hiervoor heb ik een object gemaakt met de data.
 ```js
 app.post('/profile',(req, res) => {
   res.render('profile.ejs');
@@ -14,6 +25,8 @@ app.post('/profile',(req, res) => {
   res.render('profile', { profileData: profileData });
 })
 ```
+
+En hier laad ik de data met EJS in.
 ```html
     <section>
       <h1> <%= profileData.username %> </h1>
@@ -28,7 +41,8 @@ app.post('/profile',(req, res) => {
 ```
 
 
-**Lijst met de data van de artists & bands**
+### Lijst met de data van de artists & bands
+Aangezien het mij niet is gelukt om de API van Spotify of Genius te installeren heb ik een array gemaakt met data van artiesten en bands. Ik heb ze een id, naam en image gegeven die je te zien krijg in de HTML.
 ```js
 const artists = [
   {id:1, name: 'Sleep token', image: '/static/sleeptoken.jpg'},
@@ -51,6 +65,7 @@ const artists = [
   {id:18, name: 'Bad omens', image: '/static/badomens.jpg'},
 ];
 ```
+Hoe ik het inlaad in de HTML
 ```html
         <ul>
           <% items.forEach(item => { %>
