@@ -1,6 +1,7 @@
 # Datamodel
 Tijdens de Back-end les heeft Ivo mij heel erg opweg geholpen met hoe mijn database eruit zou kunnen zien en de werking ervan. Persoonlijk vind ik het nog heel erg lastig maar ik hoop na dit weekend mijn database aan de praat te krijgen.
-AFBEELDING VAN DE STRUCTURE DIE IVO HEEFT GEMAAKT IN DE LES
+
+AFBEELDING VAN DE STRUCTURE DIE IVO HEEFT GEMAAKT IN DE LES OMZETTEN
 
 
 
