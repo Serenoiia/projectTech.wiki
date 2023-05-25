@@ -22,6 +22,7 @@ Ze gebruiken hiervoor de `{{ }}` om het te gebruiken. Je kan net zoals in JavaSc
 <p>{{firstname}} {{lastname}}</p>
 ```
 
+<br>
 
 ## Gekozen Templating engine
 Als templating engine heb ik gekozen voor EJS en niet handlebars. De grootste reden hiervoor is dat ik tijdens mijn stage gebruik heb gemaakt van Twig (Twig is a modern template engine for PHP) en dat lijkt heel veel op Handlebars. Daardoor ben ik bang dat ik die 2 door elkaar ga halen en het te verwarrend wordt voor mij.Daarnaast weet ik ook dat mijn Back-end development docent Ivo meer verstand heeft van EJS en dat als ik vast loop ik daar makkelijker vragen over kan stellen. Daarnaast leek mij het gebruik ervan niet al te lastig en best aantrekkelijk aangezien je alleen de <%= gebruikt en een aantal andere variaties daarvan.
