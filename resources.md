@@ -57,7 +57,8 @@ Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related term
 : The Field Set element - HTML: HyperText Markup Language | MDN. (2023, 13 april). https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset
 29. Template Literals: <br>
 Template literals (Template strings) - JavaScript | MDN. (2023, 16 mei). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
-
+30. Dotenv <br>
+npm: dotenv. (z.d.). npm. https://www.npmjs.com/package/dotenv
 
 <br>
 
