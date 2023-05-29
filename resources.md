@@ -59,6 +59,10 @@ Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related term
 Template literals (Template strings) - JavaScript | MDN. (2023, 16 mei). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
 30. Dotenv <br>
 npm: dotenv. (z.d.). npm. https://www.npmjs.com/package/dotenv
+31. File API error <br>
+FileReader: error property - Web APIs | MDN. (2023, April 7). https://developer.mozilla.org/en-US/docs/Web/API/FileReader/error
+32. File API <br>
+File API - Web APIs | MDN. (2023, February 24). https://developer.mozilla.org/en-US/docs/Web/API/File_API
 
 <br>
 
