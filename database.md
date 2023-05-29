@@ -58,7 +58,7 @@ app.post('/select-artists', async (req, res) => {
 })
 ```
 
-### De HTML
+## De HTML
 Om dit in de HTML goed te krijgen heb ik boven aan de form een action en een method gegeven. De action zorgt ervoor dat als je op de submit button gaat je naar de route gaat die er staat aangegeven. De Method geeft aan dat het formulier gepost wordt. Dus in de route staat er ook `app.post` inplaats van `app.get`.
 
 ```HTML
@@ -75,7 +75,7 @@ Je zet hier ook de input op hidden zodat die velden niet zichtbaar zijn op de cl
  <input type="hidden" name="tel" value="<%= tel %>" />
 ```
 
-### Data inladen
+## Data inladen
 Mijn originele plan was om de data die wordt ingevuld gelijk op de profiel pagina te zetten. Maar omdat de laatste pagina van mijn feature voor de profiel pagina geen form is heb ik het iets anders gedaan dan als ik had gewild, maar het werkt. Wat ik nu doe is de date van een profiel van MondoDB op deze pagina laden. Het werkt dus wel maar niet zoals ik had gewild. 
 ```js
 // User profile
@@ -124,11 +124,14 @@ app.get('/profile', async (req, res) => {
     </section>
 ```
 
-### Users
+<br>
+
+## Users
 Als de gebruikers mijn feature invullen wordt de volgende data verzameld:
 
 <img width="1418" alt="Schermafbeelding 2023-05-29 om 20 17 39" src="https://github.com/Serenoiia/projectTech/assets/118215949/984632d0-3b27-4bf5-b338-1e2c4a82f10c">
 
+<br>
 <br>
 
 # CRUD
@@ -138,6 +141,7 @@ Voor mijn database maak ik alleen gebruik van Create & Read.
 Doordat de gebruiker de forms invult in mijn feature wordt de data opgeslagen op de Database en een nieuw profiel aangemaakt.
 * **Read**<br>
 Om de data van het profiel in te laden wordt de data van de Database gelezen en ik het profiel geladen.
+
 <br>
 
 # Database Structure - Zonder database
@@ -209,14 +213,3 @@ Hoe ik het inlaad in de HTML
           <% }); %>
         </ul>
 ```
-
-<hr>
-
-Write about you modelled your database.
-
-* What data types are you using based on your input fields?
-* How did you structure your database (datamodel)?
-* What does the document structure look like in MongoDB?
-* Did you use multiple collections?
-
-It can be helpful to visualize the database with diagrams or screenshots of your cluster.
