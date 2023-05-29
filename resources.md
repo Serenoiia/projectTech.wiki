@@ -63,6 +63,10 @@ npm: dotenv. (z.d.). npm. https://www.npmjs.com/package/dotenv
 FileReader: error property - Web APIs | MDN. (2023, April 7). https://developer.mozilla.org/en-US/docs/Web/API/FileReader/error
 32. File API <br>
 File API - Web APIs | MDN. (2023, February 24). https://developer.mozilla.org/en-US/docs/Web/API/File_API
+33. 404 page <br>
+404 Not Found - HTTP | MDN. (2023, 10 april). https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404#custom_error_pages
+34. 404 page node.js <br>
+How to redirect 404 errors to a page in ExpressJS? (z.d.). Stack Overflow. https://stackoverflow.com/questions/6528876/how-to-redirect-404-errors-to-a-page-in-expressjs
 
 <br>
 
