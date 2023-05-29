@@ -3,13 +3,136 @@ Tijdens de Back-end les heeft Ivo mij heel erg opweg geholpen met hoe mijn datab
 
 ![client : server flow](https://github.com/Serenoiia/projectTech/assets/118215949/446329af-bc7e-4cb5-8bcc-1c90632de24d)
 
+<br>
 
+# Database Structure - MondoDB
+Na minimaal 4,5 uur lang uit vogelen hoe ik via meerdere formulieren data naar de database kan sturen heb ik dankzij ChatGBPT een antwoord. Hier onder zie je de JS die ik heb gebruikt om de data over te nemen naar de verschillende routes die forms hebben. Uiteindelijk wordt het bij de laatste form gestuurd naar MondoGB. Wat ik heir eigenlijk doe is zeggen dat het de ingevulde onderdelen na de res.render mee moet namen naar de volgende pagina. Het wordt dus nog niet naar de database gestuurd. Dat gebeurt pas bij het `// Select the band/artist page` stukje
+ 
+```js
+// Make new profile page
+app.get('/new-profile',(req, res) => {
+  res.render('make-profile.ejs', { username: '', age: '', tel: '' });
+})
 
+// Upload profile picture page
+app.post('/upload-picture',(req, res) => {
+  const { username, age, tel, file } = req.body;
+  res.render('upload-picture.ejs', { username, age, tel, file });
+})
 
+// Fill in about info
+app.post('/new-about', (req, res) => {
+  const { username, age, tel, file, about } = req.body;
+  res.render('make-about.ejs', { username, age, tel, file, about });
+});
 
-# Database Structure - Huidige oplossing
-Aangezien de deadline van Project tech eerder is dan die van Back-end heb ik nog niet mijn data base gedeelte klaar. Maar ik heb wel een tijdelijke oplossing met dummy data en data die nog in mijn server.js staan. 
+// Select the band/artist page
+app.post('/select-artists', async (req, res) => {
+  const { username, age, tel, file, about } = req.body;
 
+  const userData = {
+    username: username,
+    age: age,
+    tel: tel,
+    file: file,
+    about: about,
+  };
+
+  try {
+    await client.connect();
+
+    const db = client.db(dbName);
+    const collection = db.collection(collectionName);
+
+    await collection.insertOne(userData);
+
+    console.log('Gebruikersgegevens succesvol opgeslagen in MongoDB');
+
+    res.render('select-artists.ejs', { items: artists, username, age, tel, file, about });
+  } catch (error) {
+    console.error('Er is een fout opgetreden bij het opslaan van de gegevens:', error);
+    res.render('error-page.ejs');
+  } finally {
+    await client.close();
+  }
+})
+```
+
+### De HTML
+Om dit in de HTML goed te krijgen heb ik boven aan de form een action en een method gegeven. De action zorgt ervoor dat als je op de submit button gaat je naar de route gaat die er staat aangegeven. De Method geeft aan dat het formulier gepost wordt. Dus in de route staat er ook `app.post` inplaats van `app.get`.
+
+```HTML
+<form action="/upload-picture" method="post">
+```
+
+Zodra je op de submit button heb gelikt stuur ik de data door naar de volgende pagina door middel van de volgende code:
+Je zet hier ook de input op hidden zodat die velden niet zichtbaar zijn op de client side maar de data wel wordt mee genomen.
+```HTML
+<form action="/new-about?username=<%= username %>&age=<%= age %>&tel=<%= tel %>&file=<%= file %>" method="post">
+
+ <input type="hidden" name="username" value="<%= username %>" />
+ <input type="hidden" name="age" value="<%= age %>" />
+ <input type="hidden" name="tel" value="<%= tel %>" />
+```
+
+### Data inladen
+Mijn originele plan was om de data die wordt ingevuld gelijk op de profiel pagina te zetten. Maar omdat de laatste pagina van mijn feature voor de profiel pagina geen form is heb ik het iets anders gedaan dan als ik had gewild, maar het werkt. Wat ik nu doe is de date van een profiel van MondoDB op deze pagina laden. Het werkt dus wel maar niet zoals ik had gewild. 
+```js
+// User profile
+app.get('/profile', async (req, res) => {
+  try {
+    await client.connect();
+
+    const db = client.db(dbName);
+    const collection = db.collection(collectionName);
+
+    const userData = await collection.findOne({}); // Haal de gegevens op, je moet mogelijk een query specificeren
+
+    if (userData) {
+      const profileData = {
+        username: userData.username,
+        age: userData.age,
+        file: userData.file,
+        about: userData.about
+      };
+
+      res.render('profile', { profileData: profileData });
+    } else {
+      // Geen gegevens gevonden, handel dit op de gewenste manier af
+      res.render('profile', { profileData: null });
+    }
+  } catch (error) {
+    console.error('Er is een fout opgetreden bij het ophalen van de gegevens:', error);
+    res.render('error-page.ejs');
+  } finally {
+    await client.close();
+  }
+});
+```
+
+**Via EJS laad ik de data in**
+```HTML
+    <section>
+      <h1> <%= profileData.username %> </h1>
+      <p> Welcome </p>
+    </section>
+
+    <section>
+      <img width="100px" src="/static/<%= profileData.file %>"  alt="Profile Picture"/>
+      <P> <%= profileData.age %> years </P>
+      <P> <%= profileData.about %></P>
+    </section>
+```
+
+### Users
+Als de gebruikers mijn feature invullen wordt de volgende data verzameld:
+
+<img width="1418" alt="Schermafbeelding 2023-05-29 om 20 17 39" src="https://github.com/Serenoiia/projectTech/assets/118215949/984632d0-3b27-4bf5-b338-1e2c4a82f10c">
+
+<br>
+
+# Database Structure - Zonder database
+Toen ik mijn Database nog niet had verwerkt heb ik mijn feature met dummy data gevuld. Dat heb ik gedaan met de volgende code:
 
 ### Dummy data voor je profiel
 Wat ik hier heb gedaan is data opgeslagen om te laten zien op je profiel pagina.
@@ -41,7 +164,6 @@ En hier laad ik de data met EJS in.
       <P> <%= profileData.bio %></P>
     </section>
 ```
-
 
 ### Lijst met de data van de artists & bands
 Aangezien het mij niet is gelukt om de API van Spotify of Genius te installeren heb ik een array gemaakt met data van artiesten en bands. Ik heb ze een id, naam en image gegeven die je te zien krijg in de HTML.
@@ -78,9 +200,6 @@ Hoe ik het inlaad in de HTML
           <% }); %>
         </ul>
 ```
-
-
-_Wordt vervolgt :)_
 
 <hr>
 
