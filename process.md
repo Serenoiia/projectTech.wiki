@@ -63,5 +63,8 @@ Heb veel gewerkt aan mijn Wiki deze week. Bijna alle onderdelen zijn ingevuld. O
 Het is zoveeeeel maar er komt een eind in zicht
 
 ### Back-end
+Na minimaal 4,5 uur bezig geweest om voor elkaar te krijgen hoe ik data van verschillende formulieren op MongoDB zet en een paar mental breakdowns verder is het me eindelijk gelukt. Op verschillende pagina's heb ik formulieren staan en dat wordt nu als een geheel naar de database verstuurd.
+
+Zonder ChatGBT had ik het waarschijnlijk al lang opgegeven om de Database te fixen.
 
 ### Front-end
