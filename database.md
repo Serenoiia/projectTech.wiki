@@ -131,6 +131,15 @@ Als de gebruikers mijn feature invullen wordt de volgende data verzameld:
 
 <br>
 
+# CRUD
+Voor mijn database maak ik alleen gebruik van Create & Read.
+
+* **Create**<br>
+Doordat de gebruiker de forms invult in mijn feature wordt de data opgeslagen op de Database en een nieuw profiel aangemaakt.
+* **Read**<br>
+Om de data van het profiel in te laden wordt de data van de Database gelezen en ik het profiel geladen.
+<br>
+
 # Database Structure - Zonder database
 Toen ik mijn Database nog niet had verwerkt heb ik mijn feature met dummy data gevuld. Dat heb ik gedaan met de volgende code:
 
