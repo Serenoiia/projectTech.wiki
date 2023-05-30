@@ -213,3 +213,6 @@ Hoe ik het inlaad in de HTML
           <% }); %>
         </ul>
 ```
+
+# Conclusie
+Na ongeveer 7 uur snap ik snap voor een deel hoe de database werkt. Het is me gelukt om via meerdere formulieren data op te slaan en om data van e database te laden en te tonen. Als ik meer tijd had was ik ook nog verder gaan kijken hoe idd e lijst van artiesten in kon laden. Ik heb het wel geprobeerd maar omdat het op de plek is waar ik ook de data van de formulieren opsla werd het voor mij heel on overzichtelijk en complex en het lukte me ook niet na een aantal uur. Maar ik heb me beste gedaan! 
