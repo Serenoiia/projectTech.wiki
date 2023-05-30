@@ -20,7 +20,7 @@ De volgende data wordt verzameld:
 <br>
 
 ## Wat gebeurt er met de data
-De data die in de forms wordt ingevuld wordt naar MondoBG gestuurd en opgeslagen als user. Vervolgens wordt deze data wordt geladen op de profiel pagina. Ook heb ik een afbeelding verwerkt maar die laad ik op via de server. Als ik meer tijd had gehad was ik me gaan verdiepen in hoe je afbeeldingen op de database kan opslaan en kan inladen. 
+De data die in de forms wordt ingevuld wordt naar MondoBG gestuurd en opgeslagen als user. Vervolgens wordt deze data wordt geladen op de profiel pagina. Deze opgeslagen data wordt vervolgens op de profiel pagina getoond. Ook heb ik een afbeelding verwerkt maar die laad ik in de HTML via de server. Als ik meer tijd had gehad was ik me gaan verdiepen in hoe je afbeeldingen op de database kan opslaan en via de database kan inladen. 
 
 <img width="1418" alt="Schermafbeelding 2023-05-29 om 20 17 39" src="https://github.com/Serenoiia/projectTech/assets/118215949/ae39a1c7-3cdf-4219-995a-7f27edbb132e">
 
@@ -115,7 +115,9 @@ app.get('/profile', async (req, res) => {
 
 // 404 error if page is not found
 app.use((req, res, next) => {
-  res.status(404).send(
-      "<h1>404 Page not found on the server</h1>")
-})
+  res.status(404).render('error.ejs');
+});
 ```
+
+## Conclusie
+Het maken van routes ging vrij simpel en had ik de werking ervan ook snel door. Het meest lastige voor mij was de data opslaan van meerdere formulieren op 1 moment. Daar liep ik steeds mee vast maar het is me gelukt. Ook vond ik het heel interessant om Node, EJS en een localhost te gebruiken inplaats van een standaard HTML file die je in je browser opent. 
