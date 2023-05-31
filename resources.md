@@ -69,6 +69,8 @@ File API - Web APIs | MDN. (2023, February 24). https://developer.mozilla.org/en
 How to redirect 404 errors to a page in ExpressJS? (z.d.). Stack Overflow. https://stackoverflow.com/questions/6528876/how-to-redirect-404-errors-to-a-page-in-expressjs
 35. Autoprefixer <br>
 Autoprefixer CSS online. (z.d.). https://autoprefixer.github.io/
+36. Chrome Autofill <br>
+Disabling Chrome Autofill. (z.d.). Stack Overflow. https://stackoverflow.com/questions/15738259/disabling-chrome-autofill
 
 <br>
 
