@@ -6,7 +6,13 @@ Een APU werkt als volgt:
 * Het verzoek wordt getoond
 
 
-Ik heb gekeken naar de lijst met [web-API's op Mozilla](https://developer.mozilla.org/en-US/docs/Web/API), maar ik kon geen geschikte API vinden die goed zou passen bij mijn feature en concept. Daarom ga ik me richten op het gebruik van Third party API's. Als ik later nog een API tegenkom die ik kan gebruiken, zal ik deze toevoegen. Als ik wat extra tijd over heb, zou ik eventueel een locatie kunnen toevoegen bij mijn feauture.
+1. File API - FileReader <br>
+Hiermee zorg je ervoor dat een file beter wordt verwerkt. Je kan hiermee de status van het lezen van een bestand controleren, resultaat van het lezen ophalen en fouten afhandelen. Oftewel je kan meldingen geven dat je bestand wordt verwerkt of dat er een fout plaats vind. 
+2. Intersection Observer API <br>
+Deze API zorgt ervoor dat het weet wat er in beeld staat. Als je bijvoorbeeld ergens door scrolt weet het wanneer iets in beeld is. Hierdoor kan het element wat in beeld is een specifieke actie geven. Je maakt hiermee je Web app interactiever. 
+
+### Gekozen API
+Als eerst ga ik proberen om met de File API een ERROR statement te geven aan mijn feature. De foto wordt namelijk snel geladen dus daarvoor is het niet noodzakelijk om een LOADING statement toe te voegen. Als ik nog tijd overheb ga ik dat wel proberen toe te voegen. Als ik meer tijd zou hebben had ik de Intersection Observer API ook verwerkt bij de Spotify Iframe API.
 
 <br>
 
