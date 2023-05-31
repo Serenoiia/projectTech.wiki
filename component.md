@@ -90,9 +90,11 @@ De CSS Enhancement heb ik gebruikt om de UX van de site te verbeteren. Hierdoor 
 <br>
 
 # Browser ondersteuning
-Ik heb mijn Feature in de volgende Browser getest:
+Om ervoor te zorgen dat mijn code ondersteund wordt door meerdere browser heb ik mijn CSS door de [Autoprefixer](https://autoprefixer.github.io) gehaald. Dit zorgt ervoor dat mijn CSS door meerdere browsers beter wordt ondersteund. De browserslist van _last 4 versions_ heb ik toegepast.
+Veder heb ik mijn Feature in de volgende Browser getest:
+
 * Safari - Alle functies werken
 * Chrome - Alle functies werken
-* Firefox  - Bijna functies werken ( de date input heeft kuren)
 * Edge  - Alle functies werken
 * Opera - Alle functies werken
+* Firefox  - Bijna functies werken ( de date input en flexbox heeft kuren)
