@@ -68,3 +68,4 @@ Na minimaal 4,5 uur bezig geweest om voor elkaar te krijgen hoe ik data van vers
 Zonder ChatGBT had ik het waarschijnlijk al lang opgegeven om de Database te fixen.
 
 ### Front-end
+Deze week heb ik me gefocust om de Web APi te verwerken in mijn code. Daarnaast heb ik mijn CSS nog door de Autoprefixer gehaald en mijn Wiki aangevuld zodat alles er nu instaat. 
