@@ -13,9 +13,17 @@ Zonder css krijgt de gebruiker ook een upload button te zien. Naast de upload bu
 ![Zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/a5a06f17-a471-406e-b237-a4b38ffef217)
 
 ### Zonder JavaScript
-Zonder JavaScript krijgt de gebruiker een "error" bericht te zien. Zo weet de gebruiker dat hij de JavaScript aan moet zetten om een preview te zien van de foto. Het uploaden van een foto werkt nog steeds alleen ziet de gebruiker nu niet welke foto hij heeft geüpload.v
+Zonder JavaScript krijgt de gebruiker een "error" bericht te zien. Dit krijgt die te zijn doordat ik een `noscript` gebruik. Zo weet de gebruiker dat hij de JavaScript aan moet zetten om een preview te zien van de foto. Het uploaden van een foto werkt nog steeds alleen ziet de gebruiker nu niet welke foto hij heeft geüpload.
 
 ![Zonder javascript](https://github.com/Serenoiia/projectTech/assets/118215949/3415cb3b-9983-412e-89af-03001a5a1fdd)
+
+```js
+<noscript>
+   <p>You need to enable JavaScript to see the image preview</p>
+</noscript>
+```
+
+<br>
 
 ### Gebruikte JavaScript
 In deze code zeg ik dat als de waarde van het bestandsinput veranderd dat de huidige img die er staat verandert moet worden naar de image die net is geüpload. Oftewel de live preview. De waarde begint op nul (leeg) maar zodra er een foto wordt geüpload verandert de waarde en toont het de geüploade foto. Het change element zorgt ervoor dat de code wordt gactiveerd als er iets wordt verandert oftewel er wordt een image geüpload. Daarnaast zit er nog code tussen van de gebruikte API maar die leg ik uit op de API pagina.
