@@ -2,30 +2,63 @@
 Wat ik hier heb gedaan is ervoor gezorgd dat mijn Image previewer het blijft doen ook al wordt de CSS of JavaScript uit gezet. De reden dat ik dit heb gedaan is omdat het fijn is voor de gebruiker dat het is gelukt om een foto te uploaden. Als je alleen een button hebt dan weet je niet of het wel of niet is gelukt. Maar doordat je een preview ziet weet de gebruiker dat het is gelukt en of die er tevreden mee is. 
 
 ### Met CSS & Javascript
-Zoals je ziet krijgt de gebruiker de foto te zien. Daarnaast hoeft de foto niet vierkant te zijn. Ik heb ervoor gezorgd dat er een `object-fit: cover;` op zit zodat het goed schaalt. 
+Zoals je hieronder ziet krijgt de gebruiker de foto te zien die hij heeft geupload. Door de `object-fit: cover;` heb ik ervoor gezorgd dt het niet uitmaakt welk format de foot is, het wordt altijd vierkant. Als extra confirmatie krijgt de gebruiker nog een bericht in het groen te zien dat het is gelukt om de file te uploaden.
 
-![Met css en javaScript](https://github.com/Serenoiia/projectTech/assets/118215949/96e8e943-489d-45c6-b34f-cb4e807dc294)
+![Met css en javaScript](https://github.com/Serenoiia/projectTech/assets/118215949/c1909a52-08f1-4e70-be24-7cb5528e5959)
+
 
 ### Zonder CSS
-Zonder css krijg je de upload button te zien zodat de gebruiker nogsteeds zijn foto kan uploaden. Ook ziet de gebruiker de preview er nog. Hiervoor moest ik wel in de HTML de img een width geven om ervoor te zorgen dat de afbeelding niet het hele scherm overnam en de button verbergt. Het gaat anders te koste van de UX.
+Zonder css krijgt de gebruiker ook een upload button te zien. Naast de upload button ziet de gebruiker dat hij nog geen bestand heeft gekozen. Als de gebruiker een foot upload ziet die zowel de preview als de file uploaded successfully bericht. Naast de upload button komt ook de file naam te staan. Om ervoor te zorgen dat de afbeelding zonder css niet het hele scherm inneemt heb ik ervoor gekozen om in de HTML de img een width geven. Als ik dat niet doe gaat anders te koste van de UX doordat de next button niet meer zichtbaar is. Die staat dan ergens onderaan de foto.
 
 ![Zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/a5a06f17-a471-406e-b237-a4b38ffef217)
 
 ### Zonder JavaScript
-Zonder JavaScript werkt het uploaden van een foto nog steeds alleen ziet de gebruiker nu niet welke foto hij heeft geüpload.
+Zonder JavaScript krijgt de gebruiker een "error" bericht te zien. Zo weet de gebruiker dat hij de JavaScript aan moet zetten om een preview te zien van de foto. Het uploaden van een foto werkt nog steeds alleen ziet de gebruiker nu niet welke foto hij heeft geüpload.v
 
 ![Zonder javascript](https://github.com/Serenoiia/projectTech/assets/118215949/3415cb3b-9983-412e-89af-03001a5a1fdd)
 
 ### Gebruikte JavaScript
-Wat ik hier eigenlijk zeg is dat als de waarde van het bestandsinput veranderd dat de huidige img die er staat verandert moet worden naar de image die net is geüpload. Het begint natuurlijk leeg maar zodra er een foto wordt geüpload verandert de waarde en toont het de geüploade foto. Het change element zorgt ervoor dat de code wordt gactiveerd als er iets wordt verandert oftewel er wordt een image geüpload.
+In deze code zeg ik dat als de waarde van het bestandsinput veranderd dat de huidige img die er staat verandert moet worden naar de image die net is geüpload. Oftewel de live preview. De waarde begint op nul (leeg) maar zodra er een foto wordt geüpload verandert de waarde en toont het de geüploade foto. Het change element zorgt ervoor dat de code wordt gactiveerd als er iets wordt verandert oftewel er wordt een image geüpload. Daarnaast zit er nog code tussen van de gebruikte API maar die leg ik uit op de API pagina.
 
 ```js
-  /* Image upload */
   const fileInput = document.querySelector("#upload-image");
+  const errorMessage = document.querySelector("#error-message");
+
   fileInput.addEventListener("change", () => {
     const file = fileInput.files[0];
     if (file) {
+      const reader = new FileReader();
+
+      reader.addEventListener("error", (event) => {
+        const error = reader.error;
+        errorMessage.textContent = `Error reading the file ${error.message}`;
+      });
+
+      reader.readAsDataURL(file);
       document.querySelector("img").src = URL.createObjectURL(file);
+      
+    }
+  });
+```
+```js
+ /* Image upload server-side check */
+  document.querySelector("#upload-image").addEventListener("change", (event) => {
+    const messageElement = document.querySelector("#message");
+    const file = event.target.files[0];
+    
+    if (file) {
+      const fr = new FileReader();
+      fr.onload = () => {
+        if (fr.readyState === FileReader.DONE) {
+          messageElement.textContent = "File uploaded successfully!";
+          messageElement.style.color = "green";
+        }
+      };
+      fr.onerror = () => {
+        messageElement.textContent = "There was an error with uploading the file.";
+        messageElement.style.color = "red";
+      };
+      fr.readAsDataURL(file);
     }
   });
 ```
@@ -33,7 +66,7 @@ Wat ik hier eigenlijk zeg is dat als de waarde van het bestandsinput veranderd d
 <br>
 
 # Client-side Component - Select artists/bands
-Een onderdeel van mijn feature is dat je kan selecteren naar welke artist je luistert. Hiervoor heb ik een Array gemaakt waar de artiesten in staan zodat ik die via EJS kan aanroepen in mijn bestand:
+Een ander onderdeel van mijn feature is dat je kan selecteren naar welke artist je luistert. Hiervoor heb ik een Array gemaakt waar de artiesten in staan zodat ik die via EJS kan aanroepen in mijn bestand:
 
 ```js
 const artists = [
@@ -85,7 +118,7 @@ Wat is hier zeg is het volgende. Ik selecteer de li want daar staat de data in v
 
 
 # CSS Enhancement
-De CSS Enhancement heb ik gebruikt om de UX van de site te verbeteren. Hierdoor is het voor de gebruiker een stuk prettiger om mijn feature te gebruiken. Daarnaast heb ik er ook voor gezorgd dat de opmaak ook aantrekkelijk wordt voor de doelgroep. Dir heb ik gedaan doormiddel van het gebruik van kleuren, lettertypes, paddings, uitlijning en transitions.
+De CSS Enhancement heb ik gebruikt om de UX van de site te verbeteren. Hierdoor is het voor de gebruiker een stuk prettiger om mijn feature te gebruiken. Daarnaast heb ik er voor gezorgd dat de opmaak (het design) aantrekkelijker wordt voor de doelgroep. Dit heb ik gedaan doormiddel van het gebruik van kleuren, lettertypes, paddings, uitlijning en onderzoek (check ideas & concept en design & styling).
 
 <br>
 
