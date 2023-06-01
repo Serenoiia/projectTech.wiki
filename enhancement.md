@@ -13,14 +13,16 @@ Een andere toepassing van Progressive Enhancement is voor het tonen van errors/f
 ## Formulieren
 Bij de formulieren van mijn feature heb ik Progressive Enhancement toegepast. Dit heb ik gedaan zodat het formulier leesbaar en bruikbaar blijft ook al ontbreekt de css of de JavaScript. Tijdens een van de les kwam Mark Bakker met de opmerking dat je om je input velden een form kan zetten en een border en omheen kan krijgen als de css niet werkt. Daarnaast kan je om het formulier input een Fieldset en Legend gebruiken zodat er een border eromheen komt en een kleine title erboven. Ik heb ervoor gezorgd dat de fietste en legend alleen zichtbaar zijn als de CSS niet werkt. Dit heb ik toegepast bij elk formulier dat ik gebruik.
 
-![Form fields without css](https://github.com/Serenoiia/projectTech/assets/118215949/8d1fa18f-5a73-4d36-91ab-db28f999d6e7)
+![Form fields without css](https://github.com/Serenoiia/projectTech/assets/118215949/7cc19920-70b9-4237-a9b2-1df7635a5d78)
+
 
 
 ## Image uploader
-Voor mijn feature heb ik nog een 2e progressive enhancement gebruikt. Deze is voor de foto uploader. Als de CSS en JavaScript het doet krijg je een voorbeeld te zien van de foto die je hebt geüpload. Hierdoor krijgt de gebruiker inzicht of het is gelukt en welke foto die heeft gekozen. Als de CSS niet werkt zie je ook nog een knop met bestand kiezen en dat je geen bestand heb gekozen. En zodra je een foot upload krijg je de bestandsnaam te zien en de geplande foto. Wat wel jammer is dat als je geen JavaScript hebt de preview niet meer kan zien. En als Zowel CSS als JavaScript het niet doet dan krijg je weer de button te zien met bestand uploaden en de bestands naam die je hebt geüpload.
+Voor mijn feature heb ik nog een 2e progressive enhancement gebruikt. Deze is voor de foto uploader. Als de CSS en JavaScript het doet krijg je een voorbeeld te zien van de foto die je hebt geüpload. Hierdoor krijgt de gebruiker inzicht of het is gelukt en welke foto die heeft gekozen. Als de CSS niet werkt dan krijg je ook nog een knop met bestand kiezen te zien. Daarnaast komt de bestandsnaam te staan. Ook krijg je een melding van _File uploaden Successfully_ te zien. Als je geen JavaScript heb krijg je de melding " You need to enable JavaScript to see the image preview". Hierdoor weten mensen dat ze JavaScript aan moeten zetten om de volledige expirerende mee te krijgen. En als Zowel CSS als JavaScript zie je nog steeds de geen JavaScript meldingen en je krijgt naast de Upload file knop de bestandsnaam te zien.
 
 ### Met css en javaScript & Zonder css
-![Met css en javaScript  en zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/75f770bb-7918-45f8-b8e7-1443708bcd1b)
+![Met css en javaScript  en zonder css](https://github.com/Serenoiia/projectTech/assets/118215949/d819f412-df18-4dd6-a6e8-8199904712be)
+
 
 ### Zonder JavaScript & Zonder javaScript en CSS
-![Zonder JavaScript en Zonder javaScript en CSS](https://github.com/Serenoiia/projectTech/assets/118215949/4717235d-0088-4d83-bfbe-42e6607bc3f6)
+![Zonder JavaScript en Zonder java script en CSS](https://github.com/Serenoiia/projectTech/assets/118215949/53e67fb3-ea66-49e7-9eae-e704f187cb04)
