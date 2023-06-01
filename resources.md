@@ -71,6 +71,8 @@ How to redirect 404 errors to a page in ExpressJS? (z.d.). Stack Overflow. https
 Autoprefixer CSS online. (z.d.). https://autoprefixer.github.io/
 36. Chrome Autofill <br>
 Disabling Chrome Autofill. (z.d.). Stack Overflow. https://stackoverflow.com/questions/15738259/disabling-chrome-autofill
+37. No javascript <br>
+The Noscript element - HTML: HyperText Markup Language | MDN</i>. (2023, 13 april). <span>https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript</span>
 
 <br>
 
